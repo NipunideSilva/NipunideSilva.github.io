@@ -15,11 +15,15 @@ In addition to formal certifications, I participate in research workshops, mathe
 
 ### Deep Learning Specialization
 
-**DeepLearning.AI / Coursera** — Completed (CV-reported); 2024 is the year recorded in the existing CV.
+**DeepLearning.AI / Coursera — Completed, 2024.** [View Credential](https://www.coursera.org/account/accomplishments/specialization/D97N7RRBSF62)
+
+### Deep Neural Networks with PyTorch
+
+**IBM / Coursera — Completed, 2024.** The credential currently uses the title _Introduction to Neural Networks and PyTorch_. [View Credential](https://coursera.org/share/ac69983e52ec40c87199e8ad1cc27a1d)
 
 ### Python (Basic) Certificate
 
-**HackerRank** — Completed (reported in the prior-CV inventory); issue date and credential verification remain unconfirmed.
+**HackerRank — Completed, 2022.** [View Credential](https://www.hackerrank.com/certificates/cc3b3c2d5474)
 
 ### Google Data Analytics Professional Certificate
 
@@ -39,9 +43,7 @@ See [Research & Publications]({{ '/publications/' | relative_url }}) for the col
 
 ### OxML 2024 — Oxford Machine Learning Summer School
 
-**Participation reported; individual track and attendance details remain unverified.**
-
-Advertised [2024 programme topics](https://www.oxfordml.school/2024) included statistical and probabilistic machine learning, representation learning, reinforcement learning, computer vision, natural language processing, and generative AI. These describe programme coverage rather than a verified personal training transcript or formal certification.
+**Participation recorded — 2024:** MLx Representation Learning & Generative AI and MLx Health & Bio. [Program Website](https://www.oxfordml.school/)
 
 ## Leadership and Professional Training
 

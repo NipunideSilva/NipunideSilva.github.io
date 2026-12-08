@@ -22,9 +22,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-**Adjunct Instructor of Mathematics, Clarkson University**
+**Adjunct Instructor of Mathematics, Clarkson University** — appointed September 15, 2026.
 
-Ph.D. in Mathematics, Clarkson University, August 2026
+Ph.D. in Mathematics, Clarkson University, August 4, 2026
 
 ## About Me
 

@@ -21,7 +21,9 @@ As an applied mathematician and researcher, I seek to connect mathematical educa
 
 **Adjunct Instructor of Mathematics, Clarkson University**
 
-Fall 2026–present
+**Appointment:** September 15, 2026–present.
+
+**Teaching term:** Fall 2026.
 
 ### MA 180 — Introduction to College Mathematics
 
