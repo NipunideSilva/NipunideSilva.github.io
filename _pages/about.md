@@ -59,21 +59,9 @@ My professional interests span applied mathematical research, scientific machine
 
 ## Technical Expertise
 
-### Mathematical Modeling and Numerical Methods
-
-Dynamical systems and interacting particle models; inverse problems; numerical ODE integration; B-spline approximation; variational formulations; numerical least squares and SVD-based pseudoinverse computation. Experience applying SVD spans doctoral research and the collaborative GSMMC 2025 randomized numerical linear algebra project.
-
-### Scientific Machine Learning and Statistical Learning
-
-Nonparametric and semi-parametric force inference; nonlinear system identification, including SINDy and neural ODEs; model reduction; statistical modeling; mechanism-based model selection and noise-robustness evaluation. Academic project experience includes PCA/eigenfaces, ICA, FDA, dimensionality reduction and classification.
-
-### Programming and Scientific Computing
-
-Python, MATLAB, and Julia; NumPy, SciPy, scikit-learn, PyTorch, and TensorFlow; Jupyter notebooks and Matplotlib for computational analysis and visualization.
-
-### Research Software and Scientific Communication
-
-Python research package development; simulation and data-generation pipelines; Git; numerical evaluation procedures; scientific figures; LaTeX and collaborative manuscript preparation.
+- **Applied Mathematics and Numerical Methods:** Dynamical systems, inverse problems, system identification, variational methods, B-splines, numerical linear algebra, least squares, SVD, pseudoinverse methods, numerical simulation, and error analysis.
+- **Machine Learning and Data Analysis:** Nonparametric and semi-parametric estimation, model selection, Sparse Identification of Nonlinear Dynamics (SINDy), Neural ODEs, Dynamic Mode Decomposition (DMD), model reduction, PCA, ICA, FDA, classification, and geospatial data analysis.
+- **Programming and Scientific Computing:** Python, MATLAB, R, Julia, NumPy, SciPy, PyTorch, Matplotlib, Jupyter, Git, LaTeX, and Python package development.
 
 ## Contact
 

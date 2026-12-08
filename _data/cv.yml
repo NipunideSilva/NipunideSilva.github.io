@@ -191,16 +191,11 @@ cv:
           preparation.
     Technical Expertise:
       - bullet: >-
-          **Mathematical and numerical methods:** Dynamical systems, inverse problems, system identification, variational
-          formulations, B-splines, numerical least squares, SVD/pseudoinverse application and error analysis.
+          **Applied Mathematics and Numerical Methods:** Dynamical systems, inverse problems, system identification, variational methods, B-splines, numerical linear algebra, least squares, SVD, pseudoinverse methods, numerical simulation, and error analysis.
       - bullet: >-
-          **Statistical learning and data analysis:** Nonparametric/semi-parametric estimation; academic project experience
-          in PCA/eigenfaces, independent component analysis (ICA), Fisher discriminant analysis (FDA), dimensionality
-          reduction, classification and geospatial data analysis.
+          **Machine Learning and Data Analysis:** Nonparametric and semi-parametric estimation, model selection, Sparse Identification of Nonlinear Dynamics (SINDy), Neural ODEs, Dynamic Mode Decomposition (DMD), model reduction, PCA, ICA, FDA, classification, and geospatial data analysis.
       - bullet: >-
-          **Scientific computing and software:** Python/NumPy/SciPy, Jupyter, Git and Python research packages; MATLAB; academic-project R; LaTeX and collaborative manuscript preparation.
-      - bullet: >-
-          **Computational modeling and visualization:** Simulation/data-generation pipelines; broader experience with Sparse Identification of Nonlinear Dynamics (SINDy) and Neural Ordinary Differential Equations (NODEs); earlier Dynamic Mode Decomposition (DMD)/model-reduction research; Matplotlib and scientific visualization, including academic-project statistical animation.
+          **Programming and Scientific Computing:** Python, MATLAB, R, Julia, NumPy, SciPy, PyTorch, Matplotlib, Jupyter, Git, LaTeX, and Python package development.
     Professional Development and Research Training:
       - bullet: >-
           **Anyone’s Workbench: AI in Two Hours — Clarkson AI Institute, December 7, 2026.** Attended. Topics: AI agents and workflow automation, human–AI delegation and validation, error handling/stop conditions/escalation, and Worker–Checker–Human architecture.
