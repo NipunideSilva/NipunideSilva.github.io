@@ -104,4 +104,4 @@ Methods and tools represented in the research software: scientific Python, NumPy
 - [Research software repository](https://github.com/NipunideSilva/Collective-Dynamics-Learning-Algorithms).
 - [Notebook guide](https://github.com/NipunideSilva/Collective-Dynamics-Learning-Algorithms/blob/main/notebooks/README.md).
 
-[//]: # (Three figures from subsequent computational experiments are integrated; separate manuscript and repository provenance records are maintained in PORTFOLIO_PLAN.md. Reviewed for the initial professional release.)
+[//]: # "Three figures from subsequent computational experiments are integrated; separate manuscript and repository provenance records are maintained in PORTFOLIO_PLAN.md. Reviewed for the initial professional release."

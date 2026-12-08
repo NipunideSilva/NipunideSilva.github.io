@@ -82,13 +82,17 @@ layout: default
               {% if cv.email %}
                 <tr>
                   <td class="p-1 pr-2 font-weight-bold"><b>Primary Email</b></td>
-                  <td class="p-1 pl-2 font-weight-light"><a href="mailto:{{ cv.email | escape }}">{{ cv.email | escape }}</a></td>
+                  <td class="p-1 pl-2 font-weight-light">
+                    <a href="mailto:{{ cv.email | escape }}">{{ cv.email | escape }}</a>
+                  </td>
                 </tr>
               {% endif %}
               {% if cv.secondary_email %}
                 <tr>
                   <td class="p-1 pr-2 font-weight-bold"><b>University Email (Secondary)</b></td>
-                  <td class="p-1 pl-2 font-weight-light"><a href="mailto:{{ cv.secondary_email | escape }}">{{ cv.secondary_email | escape }}</a></td>
+                  <td class="p-1 pl-2 font-weight-light">
+                    <a href="mailto:{{ cv.secondary_email | escape }}">{{ cv.secondary_email | escape }}</a>
+                  </td>
                 </tr>
               {% endif %}
               {% if cv.phone %}
