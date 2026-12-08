@@ -6,6 +6,15 @@ cv:
   secondary_email: nrammini@clarkson.edu
   location: Potsdam, New York, USA
   website: https://nipunidesilva.github.io/
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/nipunisdsr/
+    - network: GitHub
+      url: https://github.com/NipunideSilva
+    - network: Google Scholar
+      url: https://scholar.google.com/citations?user=Ji2NkgcAAAAJ
+    - network: ORCID
+      url: https://orcid.org/0009-0009-0442-2538
   summary: >-
     Applied mathematician working at the intersection of scientific machine learning, dynamical systems and numerical
     analysis. Research centers on learning interaction laws and environmental forces from observed trajectories.

@@ -25,10 +25,6 @@ In addition to formal certifications, I participate in research workshops, mathe
 
 **HackerRank — Completed, 2022.** [View Credential](https://www.hackerrank.com/certificates/cc3b3c2d5474)
 
-### Google Data Analytics Professional Certificate
-
-**Google / Coursera** — In progress.
-
 ## Advanced Research Training
 
 ### MPI–SIAM Workshop, 2025
@@ -79,4 +75,14 @@ These activities are professional development workshops. Related instructional t
 
 ## Ongoing Learning
 
-I am exploring the AI Assessment Scale as part of professional development in AI-assisted assessment design.
+### Google Data Analytics Professional Certificate
+
+**Google / Coursera — In progress.**
+
+### Building Large Language Models from Scratch
+
+**Independent technical study — In progress.** Transformer implementation and work toward reproducing results from [Attention Is All You Need](https://arxiv.org/abs/1706.03762).
+
+### AI-Assisted Assessment Design
+
+Exploration of the AI Assessment Scale (AIAS).

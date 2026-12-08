@@ -112,11 +112,17 @@ layout: default
                   </td>
                 </tr>
               {% endif %}
-              {% if cv.website %}
+              {% if cv.website or cv.profiles %}
                 <tr>
-                  <td class="p-1 pr-2 font-weight-bold"><b>Website</b></td>
+                  <td class="p-1 pr-2 font-weight-bold"><b>Professional Links</b></td>
                   <td class="p-1 pl-2 font-weight-light">
-                    <a href="{{ cv.website }}" target="_blank">{{ cv.website }}</a>
+                    {% if cv.website %}
+                      <a href="{{ cv.website | escape }}" target="_blank" rel="noopener noreferrer">Website</a>
+                    {% endif %}
+                    {% for profile in cv.profiles %}
+                      {% if cv.website or forloop.first == false %} · {% endif %}
+                      <a href="{{ profile.url | escape }}" target="_blank" rel="noopener noreferrer">{{ profile.network | escape }}</a>
+                    {% endfor %}
                   </td>
                 </tr>
               {% endif %}
