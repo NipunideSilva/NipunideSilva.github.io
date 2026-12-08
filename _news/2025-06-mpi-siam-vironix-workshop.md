@@ -10,4 +10,4 @@ milestone_status: participated
 # Only the month is established for the personal participation record.
 ---
 
-**June 2025 — month only; day shown is for sorting.** I participated in the MPI–SIAM workshop in Claremont, California, collaborating with Vironix on evaluating synthetic chronic kidney disease data. [Research & Publications]({{ '/publications/' | relative_url }}).
+**June 2025.** I participated in the MPI–SIAM workshop in Claremont, California, collaborating with Vironix on evaluating synthetic chronic kidney disease data. [Research & Publications]({{ '/publications/' | relative_url }}).

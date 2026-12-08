@@ -27,7 +27,7 @@ In addition to formal certifications, I participate in research workshops, mathe
 
 ### Google Data Analytics Professional Certificate
 
-**Google / Coursera** — In progress, as previously reported; completion has not been confirmed.
+**Google / Coursera** — In progress.
 
 ## Advanced Research Training
 
@@ -43,13 +43,13 @@ See [Research & Publications]({{ '/publications/' | relative_url }}) for the col
 
 ### OxML 2024 — Oxford Machine Learning Summer School
 
-**Participation recorded — 2024:** MLx Representation Learning & Generative AI and MLx Health & Bio. [Program Website](https://www.oxfordml.school/)
+**Participation — 2024:** MLx Representation Learning & Generative AI and MLx Health & Bio. [Program Website](https://www.oxfordml.school/)
 
 ## Leadership and Professional Training
 
 ### Graduate Leadership Development Program
 
-**Clarkson University — 2022.** Participation is reported in the prior-CV inventory; detailed provider information and completion evidence remain unverified.
+**Clarkson University — 2022.** Leadership development program participation.
 
 ### Faculty & Professional Development
 
@@ -67,18 +67,16 @@ The advertised program included:
 - Teaching for Tomorrow.
 - Mastering Modern Academia.
 
-Program topics also included custom GPTs, prompt-based workflows, instructional preparation, assessment design, and responsible AI integration. These describe the workshop program; attendance at every session and individual project completion are not asserted.
+Program topics also included custom GPTs, prompt-based workflows, instructional preparation, assessment design, and responsible AI integration.
 
-#### Anyone's Workbench: AI in Two Hours
+#### Anyone’s Workbench: AI in Two Hours
 
-**Upcoming — planned participation.**
+**Attended — December 7, 2026, Clarkson University.** Organized by the Clarkson AI Institute.
 
-Organizer: Clarkson AI Institute. Offered dates: December 7 and 8, 2026, at Clarkson University.
-
-A two-hour hands-on working session focused on practical use of generative AI tools in academic and professional workflows. The listed dates are session offerings; attendance has not yet been confirmed.
+The workshop covered AI agents and agentic workflow design, workflow automation and conditional loops, human–AI task delegation, human-in-the-loop validation, and agent error handling, stop conditions and escalation, including the Worker–Checker–Human architecture.
 
 These activities are professional development workshops. Related instructional tools and approaches are described under [Educational Technology and Instructional Development]({{ '/teaching/#educational-technology-and-instructional-development' | relative_url }}).
 
 ## Ongoing Learning
 
-I am exploring the AI Assessment Scale as part of professional development in AI-assisted assessment design. This is exploratory learning, rather than a completed certification or a confirmed classroom implementation.
+I am exploring the AI Assessment Scale as part of professional development in AI-assisted assessment design.

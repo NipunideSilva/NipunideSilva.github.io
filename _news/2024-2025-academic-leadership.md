@@ -10,4 +10,4 @@ milestone_status: served
 # Sort by the role period's starting year; month/day are placeholders.
 ---
 
-**2024–2025 — role period; month/day shown are for sorting.** I served as President of Clarkson University's Sri Lankan Student Association and Treasurer of its Graduate Student Association. [People]({{ '/people/' | relative_url }}).
+**2024–2025.** I served as President of Clarkson University's Sri Lankan Student Association and Treasurer of its Graduate Student Association. [People]({{ '/people/' | relative_url }}).

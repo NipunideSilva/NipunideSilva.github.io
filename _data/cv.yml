@@ -198,11 +198,12 @@ cv:
           in PCA/eigenfaces, independent component analysis (ICA), Fisher discriminant analysis (FDA), dimensionality
           reduction, classification and geospatial data analysis.
       - bullet: >-
-          **Scientific computing and software:** Python, NumPy, SciPy, Jupyter, Git and Python research package organization;
-          MATLAB; R through academic project work; LaTeX and collaborative manuscript preparation.
+          **Scientific computing and software:** Python/NumPy/SciPy, Jupyter, Git and Python research packages; MATLAB; academic-project R; LaTeX and collaborative manuscript preparation.
       - bullet: >-
-          **Computational modeling and visualization:** Simulation/data-generation pipelines; broader technical experience with Sparse Identification of Nonlinear Dynamics (SINDy) and Neural Ordinary Differential Equations (NODEs); earlier research in Dynamic Mode Decomposition and model reduction; Matplotlib/scientific visualization and academic-project animated statistical visualization.
+          **Computational modeling and visualization:** Simulation/data-generation pipelines; broader experience with Sparse Identification of Nonlinear Dynamics (SINDy) and Neural Ordinary Differential Equations (NODEs); earlier Dynamic Mode Decomposition (DMD)/model-reduction research; Matplotlib and scientific visualization, including academic-project statistical animation.
     Professional Development and Research Training:
+      - bullet: >-
+          **Anyone’s Workbench: AI in Two Hours — Clarkson AI Institute, December 7, 2026.** Attended. Topics: AI agents and workflow automation, human–AI delegation and validation, error handling/stop conditions/escalation, and Worker–Checker–Human architecture.
       - bullet: "**Deep Learning Specialization — DeepLearning.AI, 2024.** [View Credential](https://www.coursera.org/account/accomplishments/specialization/D97N7RRBSF62)"
       - bullet: "**Introduction to Neural Networks and PyTorch — IBM, 2024.** [View Credential](https://coursera.org/share/ac69983e52ec40c87199e8ad1cc27a1d)"
       - bullet: "**Python (Basic) — HackerRank, 2022.** [View Credential](https://www.hackerrank.com/certificates/cc3b3c2d5474)"

@@ -10,4 +10,4 @@ milestone_status: participated
 # Only the month is established; no ordering relative to MPI is implied.
 ---
 
-**June 2025 — month only; day shown is for sorting.** I participated in the SIAM Graduate Student Mathematical Modeling Camp in Pomona, California, working with a team on randomized matrix sketching and least-squares methods. [Research & Publications]({{ '/publications/' | relative_url }}).
+**June 2025.** I participated in the SIAM Graduate Student Mathematical Modeling Camp in Pomona, California, working with a team on randomized matrix sketching and least-squares methods. [Research & Publications]({{ '/publications/' | relative_url }}).

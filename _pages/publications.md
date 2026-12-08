@@ -33,7 +33,7 @@ Collaborative workshop work examined statistical approaches to evaluating synthe
 
 ## Publications & Preprints
 
-The research manuscript is publicly available as a preprint. Its status is **Preprint — under review**, as listed on [Ming Zhong's publication page](https://mingjzhong.github.io/publications.html) (checked December 6, 2026).
+The research manuscript is publicly available as a **Preprint — under review**.
 
 {% include bib_search.liquid %}
 
