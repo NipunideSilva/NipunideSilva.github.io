@@ -1,290 +1,222 @@
+---
 cv:
-  name: Nipuni de Silva
-  label: PhD Candidate in Applied Mathematics
-  email: desilvr@clarkson.edu
-  location: Potsdam, NY
-  image: ""
-  summary: >
-    PhD candidate at Clarkson University specializing in data-driven dynamical systems
-    and scientific machine learning. Experienced in mathematical modeling, numerical methods,
-    and physics-informed machine learning with applications in biology, physics, and engineering.
-
-  social_networks:
-    - network: GitHub
-      username: NipunideSilva
-    - network: LinkedIn
-      username: nipunisdsr
-
+  name: Nipuni de Silva, Ph.D.
+  label: Applied Mathematician & Scientific Machine Learning Researcher
+  email: nipunisdsr@gmail.com
+  secondary_email: nrammini@clarkson.edu
+  location: Potsdam, New York, USA
+  website: https://nipunidesilva.github.io/
+  summary: >-
+    Applied mathematician working at the intersection of scientific machine learning, dynamical systems and numerical
+    analysis. Research centers on learning interaction laws and environmental forces from observed trajectories.
   address:
     city: Potsdam
     region: New York
     countryCode: US
-
   sections:
+    Research Interests:
+      - bullet: >-
+          Scientific machine learning; data-driven dynamical systems; inverse problems and system identification;
+          interacting particle systems and collective dynamics; numerical analysis and scientific computing; statistical
+          learning and model reduction.
     Education:
       - institution: Clarkson University
-        location: Potsdam, NY
-        url: https://www.clarkson.edu/
-        area: Mathematics
-        studyType: PhD
-        start_date: 2022
-        end_date: 2026
+        studyType: Ph.D. in Mathematics
+        date: August 2026
         highlights:
-          - "Advisor: Dr. James Greene"
-          - "Thesis: Dynamics on Collective Motion"
-          - "GPA: 3.84 / 4.00"
-
+          - "Dissertation: “Learning Environmental and Interaction Dynamics in Collective Behavior.”"
+          - >-
+            Advisor: [James M. Greene](https://jamesgreenelab.org/). Research collaborator: [Ming Zhong](https://mingjzhong.github.io/)
+            (University of Houston).
       - institution: Clarkson University
-        location: Potsdam, NY
-        url: https://www.clarkson.edu/
-        area: Mathematics
-        studyType: MS
-        start_date: 2019
-        end_date: 2022
-        highlights:
-          - "GPA: 3.83 / 4.00"
-
+        studyType: Master of Science in Mathematics
+        date: May 2022
       - institution: University of Kelaniya
-        location: Kelaniya, Sri Lanka
-        url: https://www.kln.ac.lk/
-        area: Mathematics (Minor - Computer Science)
-        studyType: BSc
-        start_date: 2014
-        end_date: 2018
-        highlights:
-          - "GPA: 3.73 / 4.00"
-          - "Dean's List 2016–2017, 2017–2018"
-
-    Experience:
-      - company: Clarkson University
-        position: PhD Candidate & Research Assistant
-        location: Potsdam, NY
-        start_date: 2023
-        end_date: present
-        highlights:
-          - Designed a variational learning framework to infer interaction kernels and environmental forces in physics-inspired collective dynamics models using trajectory data from high-dimensional agent-based systems.
-          - Implemented parametric and nonparametric estimators for interaction laws and evaluated performance under varying data regimes and noise levels.
-          - Developed reproducible simulation and evaluation pipelines incorporating training randomness analysis, KDE-based weighting, and statistically grounded error metrics.
-          - Applied methods to models in biology, physics, and engineering including phototaxis in bacteria and opinion dynamics.
-
-      - company: Vironix Health — MPI–SIAM Workshop
-        position: Industry Research Collaborator
-        location: Claremont, CA
-        start_date: 2025
-        end_date: 2025
-        highlights:
-          - Developed a domain-expertise-aware aggregation framework reweighting GAN discriminator outputs using distances in VAE-learned latent spaces.
-          - Designed a decision model to reassess clinician judgments on synthetic chronic kidney disease (CKD) patient reports.
-
-      - company: SIAM Graduate Student Mathematical Modeling Camp (GSMMC)
-        position: Research Collaborator
-        location: Pomona, CA
-        start_date: 2025
-        end_date: 2025
-        highlights:
-          - Investigated randomized least-squares regression using Johnson–Lindenstrauss sketching methods (SJLT, SRHT) to reduce dimensionality while preserving predictive accuracy.
-          - Applied techniques to high-dimensional classification tasks including cancer detection and handwritten digit recognition.
-
-      - company: University of Kelaniya
-        position: Instructor, Department of Mathematics
-        location: Kelaniya, Sri Lanka
-        start_date: 2018
-        end_date: 2019
-        highlights:
-          - Taught Scientific Computing I & II (MATLAB), Elementary ODEs, and Discrete Mathematics for Computing.
-
-    Teaching:
-      - company: Clarkson University
-        position: Teaching Assistant & Instructor, Department of Mathematics
-        location: Potsdam, NY
-        start_date: 2019
-        end_date: present
-        highlights:
-          - "Instructor: MA 41 Co-Calculus I (Fall 2021, Spring 2023, Spring 2024, Fall 2025), MA 42 Co-Calculus II (Fall 2022, Fall 2024)"
-          - "Teaching Assistant: Calculus I–III, Elementary ODEs, Numerical Methods — supporting 120+ students per semester"
-
-    Publications:
-      - title: "Nonparametric Learning of Environmental and Collective Dynamics"
-        authors:
-          - de Silva, Nipuni
-          - Zhong, Ming
-          - Greene, James
-        publisher: Manuscript in advanced preparation; preprint planned prior to submission
-        releaseDate: 2026
-
-      - title: "Randomized Matrix Sketching and Least Squares Methods for Classification Problems"
-        authors:
-          - Besabe, Lander
-          - Bhatt, Harshit
-          - Calman, Kendra
-          - Chen, Jessie
-          - de Silva, Nipuni
-          - Dodamgodage, Sucharitha
-        publisher: SIAM Graduate Student Mathematical Modeling Camp
-        releaseDate: 2025
-        url: https://www.siam.org/media/42tb0vd0/gsmmc2025_matrixskectching.pdf
-
-      - title: "Analysis of Clinician Evaluation of Synthetic Chronic Kidney Disease Data"
-        authors:
-          - Aminian, Manuchehr
-          - de Silva, Nipuni
-          - Dodamgodage, Sucharitha
-          - Edwards, David A
-          - Gandhi, Darsh
-          - Harbour, Nicholas
-          - Van Le, Hai
-          - Lopes, Luan
-          - Petrucci, Adam
-          - Samakhoana, Thabo
-        publisher: SIAM Mathematical Problems in Industry Workshop
-        releaseDate: 2025
-        url: https://www.siam.org/media/coxjdvkn/2025vironix_final.pdf
-
-    Talks:
-      - title: Dynamics and Learning of Collective Systems
-        date: 2025-10-01
-        venue: Mathematical Association of America (MAA) — Seaway Fall Meeting 2025
-
-      - title: Learning Interactions in Collective Dynamics
-        date: 2025-03-01
-        venue: Institute for Mathematical and Statistical Innovations (IMSI) — Emergent Behavior in Complex Systems
-
-      - title: Dynamics and Learning for Interacting Particle Systems
-        date: 2024-05-01
-        venue: ICERM — Interacting Particle Systems Workshop
-
-      - title: Dynamics and Learning of Interacting Particle Systems
-        date: 2024-04-01
-        venue: Clarkson University Research and Project Showcase (RAPS)
-
-      - title: Data-Driven Stochastic Differential Equation Models for Emergent Behavior in Collective Dynamics
-        date: 2023-11-01
-        venue: SIAM New York–New Jersey–Pennsylvania Section Conference (SIAM-NNP)
-
-      - title: Deep Learning the Dynamical Model for Evolution of Two-Dimensional Vortex Dynamics
-        date: 2023-06-01
-        venue: SIAM Conference on Applications of Dynamical Systems (DS23), Portland
-
-    Awards:
-      - title: Graduate Student Teaching Award
-        awarder: Clarkson University — CREW (Celebration and Recognition of Excellence Weekend)
-        date: 2025
-
-      - title: IMSI Travel Support
+        studyType: Bachelor of Science in Mathematics, Minor in Computer Science
+        date: March 2018
+    Honors and Awards:
+      - title: Graduate Teaching Assistant Award
+        awarder: Clarkson University
+        date: "2025"
+      - title: Travel Support
         awarder: Institute for Mathematical and Statistical Innovation (IMSI)
-        date: 2025
-
-      - title: NNP-SIAM Travel Award
-        awarder: Society for Industrial and Applied Mathematics
-        date: 2024
-
-      - title: ICERM Travel Support
-        awarder: ICERM — Interacting Particle Systems Workshop
-        date: 2024
-
-      - title: CUGSA Graduate Student Travel Award
+        date: "2025"
+      - title: Travel Support
+        awarder: Institute for Computational and Experimental Research in Mathematics (ICERM)
+        date: "2024"
+      - title: Graduate Student Travel Award
         awarder: Clarkson University Graduate Student Association
-        date: 2024
-
-      - title: CUGSA Graduate Student Travel Award
+        date: "2024"
+      - title: Graduate Student Travel Award
         awarder: Clarkson University Graduate Student Association
-        date: 2023
+        date: "2023"
+    Academic Appointments:
+      - bullet: "**Adjunct Instructor of Mathematics — Clarkson University:** Fall 2026–present."
+      - bullet: "**Graduate Teaching Assistant and Instructor — Clarkson University:** August 2019–August 2026."
+      - bullet: "**Temporary Lecturer — University of Kelaniya:** 2018."
+      - bullet: "**Teaching Assistant — University of Kelaniya:** 2017–2018."
+    Publications:
+      - title: Simultaneous inference of environmental and interaction forces in collective dynamics
+        authors:
+          - Nipuni de Silva
+          - Ming Zhong
+          - James M. Greene
+        publisher: Preprint — under review
+        releaseDate: "2026"
+        url: https://arxiv.org/abs/2608.25181
+        summary: >-
+          arXiv:2608.25181. [Versioned full text](https://arxiv.org/html/2608.25181v1) · [Research software](https://github.com/NipunideSilva/Collective-Dynamics-Learning-Algorithms)
+      - title: Analysis of Clinician Evaluation of Synthetic Chronic Kidney Disease Data
+        authors:
+          - Manuchehr Aminian
+          - Nipuni de Silva
+          - Sucharitha Dodamgodage
+          - David A. Edwards
+          - Darsh Gandhi
+          - Nicholas Harbour
+          - Hai Van Le
+          - Luan Lopes
+          - Adam Petrucci
+          - Thabo Samakhoana
+        publisher: >-
+          Collaborative Mathematical Problems in Industry (MPI) workshop report, Society for Industrial and Applied
+          Mathematics (SIAM)
+        releaseDate: "2025"
+        url: https://www.siam.org/media/coxjdvkn/2025vironix_final.pdf
+        summary: "[Collaborative code](https://github.com/Harbour-N/Vironix_MPI_2025)"
+      - title: Randomized Matrix Sketching and Least Squares Methods for Classification Problems
+        authors:
+          - Lander Besabe
+          - Harshit Bhatt
+          - Kendra Calman
+          - Jessie Chen
+          - Nipuni de Silva
+          - Sucharitha Dodamgodage
+          - Mahrokh Najaf
+          - Rebecca Rodrigues
+          - Thabo Samakhoana
+        publisher: SIAM Graduate Student Mathematical Modeling Camp (GSMMC) report
+        releaseDate: "2025"
+        url: https://www.siam.org/media/42tb0vd0/gsmmc2025_matrixskectching.pdf
+        summary: "Mentor: Henry Boateng."
+    Research Experience:
+      - bullet: >-
+          **Doctoral Researcher — Clarkson University.** **Collective dynamics research; completed August 2026. First
+          author and lead computational developer.** Developed mathematical learning methods and computational implementations
+          for simultaneous inference of interaction laws and environmental or intra-agent forces. The collaborative
+          framework combines structured dynamical models, variational learning and mechanism selection.
+      - bullet: |-
+          **Shared intellectual contributions**
 
-      - title: Dean's List
-        awarder: Faculty of Science, University of Kelaniya
-        date: 2017
+          - Research conceptualization and design.
+          - Mathematical formulation of the joint force-inference problem.
+          - Manuscript development and writing with James M. Greene and Ming Zhong.
+      - bullet: |-
+          **Lead responsibilities**
 
-      - title: Dean's List
-        awarder: Faculty of Science, University of Kelaniya
-        date: 2016
+          - Developed nonparametric and semi-parametric learning algorithms.
+          - Developed the mechanism-based model-selection framework.
+          - Developed numerical simulation and data-generation pipelines.
+          - Implemented B-spline approximation and numerical least-squares methods, applying singular value decomposition (SVD) to pseudoinverse computation.
+          - Developed numerical validation, error metrics, and error-analysis procedures.
+          - Led sample-complexity and noise-robustness experiments.
+          - Developed and organized the Python research software package.
+          - Produced scientific figures and visualizations.
+          - Led manuscript preparation alongside substantial collaborative writing contributions.
+      - bullet: >-
+          **Vortex dynamics and model reduction — Clarkson University.** **Summer 2022.** Investigated data-driven
+          representations of two-dimensional vortex dynamics with Marko Budišić using autoencoders, principal component
+          analysis (PCA) and neural ordinary differential equations (ODEs); related SIAM Conference on Applications
+          of Dynamical Systems (DS23) poster, 2023.
+      - bullet: >-
+          **Dynamic Mode Decomposition and tidal modeling.** **Summer 2021.** Studied tidal patterns and short-horizon
+          forecasting in the Strait of Gibraltar using Dynamic Mode Decomposition (DMD) of simulated sea-surface data
+          in MATLAB.
+    Research Software:
+      - bullet: >-
+          **ips-learning — lead computational developer.** Python research package accompanying the collective-dynamics
+          preprint. [Public repository](https://github.com/NipunideSilva/Collective-Dynamics-Learning-Algorithms)
+    Collaborative Research Programs:
+      - bullet: >-
+          **SIAM Graduate Student Mathematical Modeling Camp — June 2025.** Participant and report coauthor, Pomona,
+          California. Applied SVD in collaborative randomized numerical linear algebra and scalable least-squares
+          work for classification; Henry Boateng served as mentor.
+      - bullet: >-
+          **MPI–SIAM Workshop / Vironix Health — June 2025.** Participant and report coauthor, Claremont, California.
+          The multidisciplinary team studied evaluation of synthetic chronic kidney disease data and variability in
+          clinician assessments.
+    Talks & Posters:
+      - bullet: |-
+          **Conference talk**
 
-    Leadership:
-      - company: Sri Lankan Student Association, Clarkson University
-        position: President
-        location: Potsdam, NY
-        start_date: 2024
-        end_date: 2025
-        highlights:
-          - Led cross-functional student initiatives, coordinated events and resources, and represented community needs to university stakeholders.
+          - **Learning Interactions in Collective Dynamics.** Mathematical Association of America (MAA) Seaway Fall Meeting, Canton, New York, October 2025. Authors: Nipuni de Silva, James M. Greene, and Ming Zhong.
+      - bullet: |-
+          **Research posters**
 
-      - company: Sri Lankan Student Association, Clarkson University
-        position: Secretary
-        location: Potsdam, NY
-        start_date: 2023
-        end_date: 2024
+          - **Learning Interactions in Collective Dynamics.** Emergent Behavior in Complex Systems of Interacting Agents, Institute for Mathematical and Statistical Innovation (IMSI), March 2025. Authors: Nipuni de Silva, Uresha Dias, and James M. Greene.
+          - **Dynamics and Learning for Interacting Particle Systems.** Interacting Particle Systems: Analysis, Control, Learning and Computation, ICERM, May 2024. Authors: Nipuni de Silva, Uresha Dias, and James M. Greene.
+          - **Data-Driven Stochastic Differential Equation Models for Emergent Behavior in Collective Dynamics.** SIAM New York–New Jersey–Pennsylvania Section Conference (SIAM-NNP), 2023. Nipuni de Silva.
+          - **Deep Learning the Dynamical Model for Evolution of Persistent Homology of Two Dimensional Vortex Dynamics.** SIAM Conference on Applications of Dynamical Systems (DS23), Portland, May 2023. Authors: Nipuni de Silva and Marko Budišić.
+      - bullet: |-
+          **University presentations**
 
-      - company: Graduate Student Association, Clarkson University
-        position: Treasurer
-        location: Potsdam, NY
-        start_date: 2024
-        end_date: 2025
-        highlights:
-          - Managed budgets, coordinated events for 150+ participants, and collaborated with faculty and university administration.
+          - **Dynamics and Learning of Interacting Particle Systems.** Clarkson University Research and Project Showcase (RAPS), April 2024. Nipuni de Silva and Uresha Dias; advisor James M. Greene.
+          - **Neural Ordinary Differential Equations.** Department seminar, Clarkson University, March 7, 2023. Nipuni de Silva.
+          - **Data Driven Reduced-Order Modeling Using Neural Networks.** MA 725 course presentation, Clarkson University, October 25, 2022. Nipuni de Silva.
+    Teaching Experience:
+      - bullet: |-
+          **Clarkson University**
 
-      - company: Graduate Student Association, Clarkson University
-        position: Councilor & Committee Member
-        location: Potsdam, NY
-        start_date: 2023
-        end_date: 2025
-        highlights:
-          - Travel Grants Committee (Lead, 2024–2025)
-          - Financial Bylaw Revision Committee (Lead, 2024–2025)
-          - Association Bylaw Revision Committee
-          - Academic Integrity Committee
+          **Current instruction:** MA 180 — Introduction to College Mathematics; MA 181 — Basic Calculus.
 
-    Skills:
-      - name: Programming
-        icon: fa-solid fa-code
-        keywords: "Python, MATLAB, Julia"
+          **Previous independent instruction:**
 
-      - name: Machine Learning & Data Science
-        icon: fa-solid fa-brain
-        keywords: "PyTorch, TensorFlow, NumPy, SciPy, scikit-learn, Neural ODEs, SINDy, Physics-informed ML"
+          - MA 41 — Co-Calculus I: Fall 2025; Spring 2024; Spring 2023; Fall 2021.
+          - MA 42 — Co-Calculus II: Fall 2024; Fall 2022.
 
-      - name: Mathematics
-        icon: fa-solid fa-square-root-variable
-        keywords: "Dynamical Systems, Numerical Methods, Optimization, Statistical Modeling, Stochastic Differential Equations"
+          **Teaching assistance:** Calculus I–III; Elementary Ordinary Differential Equations (MA 232, Fall 2023 and Fall 2022); Numerical Methods.
+      - bullet: |-
+          **University of Kelaniya**
 
-      - name: Tools
-        icon: fa-solid fa-wrench
-        keywords: "Git, LaTeX, MATLAB"
+          **Temporary Lecturer:** Independent instruction in Elementary Ordinary Differential Equations.
 
-    Certificates:
-      - name: Deep Learning Specialization
-        date: 2024
-        issuer: DeepLearning.AI
-        icon: fa-solid fa-certificate
+          **Teaching Assistant:** Assistance with Numerical Methods, Scientific Computing and Discrete Mathematics.
+      - bullet: >-
+          **Instructional development:** Conceptual reasoning, visualization and applied examples; LaTeX, Python,
+          MATLAB, Moodle, WebAssign, spreadsheet-based assessment workflows and artificial intelligence (AI)-assisted
+          preparation.
+    Technical Expertise:
+      - bullet: >-
+          **Mathematical and numerical methods:** Dynamical systems, inverse problems, system identification, variational
+          formulations, B-splines, numerical least squares, SVD/pseudoinverse application and error analysis.
+      - bullet: >-
+          **Statistical learning and data analysis:** Nonparametric/semi-parametric estimation; academic project experience
+          in PCA/eigenfaces, independent component analysis (ICA), Fisher discriminant analysis (FDA), dimensionality
+          reduction, classification and geospatial data analysis.
+      - bullet: >-
+          **Scientific computing and software:** Python, NumPy, SciPy, Jupyter, Git and Python research package organization;
+          MATLAB; R through academic project work; LaTeX and collaborative manuscript preparation.
+      - bullet: >-
+          **Computational modeling and visualization:** Simulation/data-generation pipelines; broader technical experience with Sparse Identification of Nonlinear Dynamics (SINDy) and Neural Ordinary Differential Equations (NODEs); earlier research in Dynamic Mode Decomposition and model reduction; Matplotlib/scientific visualization and academic-project animated statistical visualization.
+    Professional Development and Research Training:
+      - bullet: >-
+          **KEEN Crescendo Faculty Development Workshop — Clarkson University, November 9, 2026.** Attended. Presenter:
+          Dr. Sidaard Gunasekaran, University of Dayton. Advertised topics included active learning, metacognition
+          and responsible AI integration.
+      - bullet: >-
+          **Oxford Machine Learning Summer School (OxML) — 2024.** Reported participation in MLx Health & Bio and
+          MLx Representation Learning & Generative AI.
+      - bullet: "**Graduate leadership development program — Clarkson University, 2022.** Participation."
+    Leadership and Academic Service:
+      - bullet: |-
+          **Sri Lankan Student Association — Clarkson University**
 
-    Languages:
-      - name: English
-        summary: "Fluent"
+          - **President &#124; 2024–2025:** Led organizational planning, student representation, event management and team coordination.
+          - **Secretary &#124; 2023–2024:** Maintained documentation and supported administration and organizational coordination.
+      - bullet: |-
+          **Graduate Student Association — Clarkson University**
 
-      - name: Sinhala
-        summary: "Native speaker"
+          - **Treasurer &#124; 2024–2025:** Elected to the executive leadership team after serving as Councilor. Oversaw budgeting, financial planning, fund allocation and financial governance. Served as Lead Member of the Travel Grants Committee and Financial Bylaw Revision Committee, and as a member of the Association Bylaw Revision Committee; contributed to policy development and bylaw revisions.
+          - **Councilor &#124; 2023–2024:** Elected with the third-highest vote count. Represented graduate student interests in governance, policy discussions and decision-making. Served on the Travel Grants Committee and Academic Integrity Committee.
 
-    Affiliations:
-      - name: Association for Women in Mathematics (AWM)
-        icon: fa-solid fa-users
-      - name: Society for Mathematical Biology (SMB)
-        icon: fa-solid fa-users
-      - name: Society for Industrial and Applied Mathematics (SIAM)
-        icon: fa-solid fa-users
-      - name: Pi Mu Epsilon
-        icon: fa-solid fa-users
-
-    References:
-      - name: Dr. James Greene
-        icon: fa-solid fa-user
-        reference: Assistant Professor, Department of Mathematics, Clarkson University, Potsdam, NY
-
-      - name: Dr. Guangming Yao
-        icon: fa-solid fa-user
-        reference: Department Chair, Department of Mathematics, Clarkson University, Potsdam, NY
-
-      - name: Dr. Thevasha Sathiyakumar
-        icon: fa-solid fa-user
-        reference: Visiting Assistant Professor, Clarkson University, Potsdam, NY
-
-      - name: Prof. Christopher Martin
-        icon: fa-solid fa-user
-        reference: Instructor, Clarkson University, Potsdam, NY
+          Collaborated with faculty, administrators and student representatives across student-organization roles.

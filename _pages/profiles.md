@@ -8,7 +8,7 @@ nav_order: 4
 
 profiles:
   - align: left
-    image: james_greene.jpg
+    image: james_greene.jpeg
     content: about_james_greene.md
     image_circular: true
     more_info: >
@@ -52,7 +52,7 @@ profiles:
       <p>Pomona, CA</p>
 
   - align: right
-    image: gsa_team.jpg
+    image: gsa_team.png
     content: gsa.md
     image_circular: false
     more_info: >

@@ -4,9 +4,12 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 2
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
+cv_pdf: /assets/pdf/nipuni_de_silva_cv.pdf
+cv_format: rendercv
+description: Academic curriculum vitae and applied mathematics résumé, covering research, teaching, and scientific computing.
 toc:
   sidebar: left
 ---
+
+- [Download Academic CV (PDF)]({{ '/assets/pdf/nipuni_de_silva_cv.pdf' | relative_url }})
+- [Download Applied Mathematics Résumé (PDF)]({{ '/assets/pdf/nipuni_de_silva_applied_mathematics_resume.pdf' | relative_url }})

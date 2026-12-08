@@ -4,12 +4,13 @@
 
 title: Nipuni de Silva # the website title (if blank, full name will be used instead)
 first_name: Nipuni
-middle_name: S.
+middle_name: # Use the approved professional display name, Nipuni de Silva.
 last_name: de Silva
 contact_note: >
-  Email me at desilvr@clarkson.edu
+  Primary (personal): <a href="mailto:nipunisdsr@gmail.com">nipunisdsr@gmail.com</a>.
+  Secondary (university): <a href="mailto:nrammini@clarkson.edu">nrammini@clarkson.edu</a>.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  PhD student at Clarkson University working on data-driven dynamical systems and physics-informed machine learning. I am passionate about developing interpretable machine learning models that can provide insights into complex physical phenomena and help us better understand the world around us.
+  Applied Mathematician & Scientific Machine Learning Researcher. Adjunct Instructor of Mathematics at Clarkson University, with a Ph.D. in Mathematics (2026). Research interests include data-driven dynamical systems, inverse problems, and computational modeling.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> 
   with <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> theme. 
@@ -57,7 +58,7 @@ navbar_fixed: true
 footer_fixed: true
 search_enabled: true
 socials_in_search: true
-posts_in_search: true
+posts_in_search: false
 bib_search: true
 
 # Dimensions
@@ -98,10 +99,10 @@ lsi: false # produce an index for related posts
 
 # Pagination
 pagination:
-  enabled: true
+  enabled: false
 
 related_blog_posts:
-  enabled: true
+  enabled: false
   max_related: 5
 
 # Giscus comments (RECOMMENDED)
@@ -121,7 +122,7 @@ giscus:
   lang: en
 
 # Disqus comments (DEPRECATED)
-disqus_shortname: al-folio # put your disqus shortname
+disqus_shortname: # No verified personal account; do not use the theme's demonstration account.
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
@@ -183,6 +184,19 @@ kramdown:
 # Includes & excludes
 include: ["_pages", "_scripts"]
 exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - ANALYTICS.md
+  - QUICKSTART.md
+  - SEO.md
+  - TROUBLESHOOTING.md
+  - _pages/dropdown.md
+  - assets/jupyter/
+  - assets/html/relativity.html
+  - assets/plotly/demo.html
+  - _pages/blog.md
+  - _posts/
+  - _sample_posts/
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
@@ -197,6 +211,13 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
+  - PORTFOLIO_PLAN.md
+  - CAREER_RECORD.md
+  - ACADEMIC_CV_DRAFT.md
+  - APPLIED_MATHEMATICS_RESUME_DRAFT.md
+  - QUANTITATIVE_RESEARCH_RESUME_DRAFT.md
+  - MACHINE_LEARNING_DATA_SCIENCE_RESUME_DRAFT.md
+  - career_documents/
   - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
@@ -212,7 +233,6 @@ plugins:
   - jekyll-archives-v2
   - jekyll-cache-bust
   - jekyll-email-protect
-  - jekyll-feed
   - jekyll-get-json
   - jekyll-imagemagick
   - jekyll-jupyter-notebook
@@ -260,14 +280,21 @@ terser:
 # -----------------------------------------------------------------------------
 
 jekyll-archives:
+  books:
+    enabled: [year, tags, categories]
+    layout: archive
+    permalinks:
+      year: "/books/:year/"
+      tags: "/books/tag/:name/"
+      categories: "/books/category/:name/"
   posts:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
+    enabled: [] # Blog archives disabled; News is a separate collection.
     permalinks:
       year: "/blog/:year/"
       tags: "/blog/:type/:name/"
       categories: "/blog/:type/:name/"
 
-display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"] # these tags will be displayed on the front page of your blog
+display_tags: [] # Blog tag navigation disabled.
 display_categories: [] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------

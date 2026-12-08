@@ -2,6 +2,40 @@
 
 A simple, clean, and responsive Jekyll theme for academics.
 
+## Project-Specific Portfolio Rules
+
+This repository is Nipuni de Silva's professional portfolio, `NipunideSilva.github.io`, serving academic, research, and industry recruiters.
+Apply the existing al-folio guidance within the following project-specific constraints; these constraints take precedence over generic theme customization recommendations.
+
+**Professional positioning:** Applied Mathematician | Scientific Machine Learning Researcher | Data-Driven Modeling & Dynamical Systems
+
+- Retain the existing Jekyll framework and al-folio theme.
+- Prioritize content development before visual redesign.
+- Do not change CSS, typography, colors, layouts, themes, or dependencies unless explicitly requested. Generic setup and formatting instructions do not authorize dependency changes.
+- Do not invent qualifications, certifications, research results, or achievements.
+- Clearly distinguish completed, ongoing, and planned work; do not present planned work as an accomplishment.
+- Preserve existing authentic content.
+- Preserve the approved People page (`_pages/profiles.md`, `/people/`, and its navigation entry), all individual profiles, collaborator/workshop and leadership/student-association entries, photographs, descriptions, and alternating layout. Do not consolidate, delete, relocate, replace, or otherwise change this page without separate user approval.
+- Remove or replace irrelevant al-folio demonstration content only when instructed.
+- Make changes incrementally and stay within the scope of the current stage.
+- Do not overwrite unrelated local changes, including through repository-wide formatting.
+- Do not commit or push without the user's approval. The existing pre-commit checklist applies when a commit is approved.
+
+The approved website structure is:
+
+1. Home / About
+2. Research & Publications
+3. Projects
+4. Teaching
+5. Professional Development
+6. CV & Résumé
+7. Contact
+8. People
+
+Maintain approved content decisions, implementation stages, and progress in [PORTFOLIO_PLAN.md](PORTFOLIO_PLAN.md).
+Keep that internal planning document excluded from the generated public website through `_config.yml`.
+The initial documentation stage permits only project documentation and the planning document's build exclusion; website content and appearance changes belong to later requested stages.
+
 ## Quick Links by Role
 
 - **Are you a coding agent?** → Read [`.github/copilot-instructions.md`](.github/copilot-instructions.md) first (tech stack, build, CI/CD, common pitfalls & solutions)

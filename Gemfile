@@ -8,7 +8,7 @@ group :jekyll_plugins do
     gem 'jekyll-archives-v2'
     gem 'jekyll-cache-bust'
     gem 'jekyll-email-protect'
-    gem 'jekyll-feed'
+    gem 'jekyll-feed', require: false # Retain the dependency without loading the disabled blog/RSS generator.
     gem 'jekyll-get-json'
     gem 'jekyll-imagemagick'
     gem 'jekyll-jupyter-notebook'

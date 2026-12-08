@@ -27,6 +27,7 @@ layout: default
           target="_blank"
           rel="noopener noreferrer"
           class="float-right"
+          aria-label="Download academic CV (PDF)"
         >
           <i class="fa-solid fa-file-pdf"></i>
         </a>
@@ -38,6 +39,7 @@ layout: default
   </header>
 
   <article>
+    {{ content }}
     <div class="cv">
       {% comment %} Determine which CV format to render {% endcomment %}
       {% assign render_rendercv = false %}
@@ -79,8 +81,14 @@ layout: default
               {% endif %}
               {% if cv.email %}
                 <tr>
-                  <td class="p-1 pr-2 font-weight-bold"><b>Email</b></td>
-                  <td class="p-1 pl-2 font-weight-light">{{ cv.email }}</td>
+                  <td class="p-1 pr-2 font-weight-bold"><b>Primary Email</b></td>
+                  <td class="p-1 pl-2 font-weight-light"><a href="mailto:{{ cv.email | escape }}">{{ cv.email | escape }}</a></td>
+                </tr>
+              {% endif %}
+              {% if cv.secondary_email %}
+                <tr>
+                  <td class="p-1 pr-2 font-weight-bold"><b>University Email (Secondary)</b></td>
+                  <td class="p-1 pl-2 font-weight-light"><a href="mailto:{{ cv.secondary_email | escape }}">{{ cv.secondary_email | escape }}</a></td>
                 </tr>
               {% endif %}
               {% if cv.phone %}
@@ -183,7 +191,7 @@ layout: default
                 {% for entry in section_entries %}
                   {% if entry.bullet %}
                     <ul class="card-text font-weight-light list-group list-group-flush">
-                      <li class="list-group-item">{{ entry.bullet | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+                      <li class="list-group-item">{{ entry.bullet | markdownify }}</li>
                     </ul>
                   {% elsif entry.label %}
                     <div class="card-text font-weight-light">

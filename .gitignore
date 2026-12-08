@@ -13,3 +13,10 @@ assets/rendercv/rendercv_output/*.typ
 Gemfile.lock
 node_modules/
 vendor
+/CAREER_RECORD.md
+/ACADEMIC_CV_DRAFT.md
+/APPLIED_MATHEMATICS_RESUME_DRAFT.md
+/QUANTITATIVE_RESEARCH_RESUME_DRAFT.md
+/MACHINE_LEARNING_DATA_SCIENCE_RESUME_DRAFT.md
+/career_documents/
+/PORTFOLIO_PLAN.md
