@@ -9,23 +9,16 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-blog",
-          title: "blog",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/blog/";
-          },
-        },{id: "nav-cv",
+  },{id: "nav-cv",
           title: "CV",
-          description: "This is a description of the page. You can modify it in &#39;_pages/cv.md&#39;. You can also change or remove the top pdf download button.",
+          description: "Academic curriculum vitae and applied mathematics résumé, covering research, teaching, and scientific computing.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-publications",
-          title: "publications",
-          description: "My academic publications and workshop reports.",
+        },{id: "nav-research-amp-publications",
+          title: "Research &amp; Publications",
+          description: "Research in collective dynamics, scientific machine learning, and computational modeling, with preprints, presentations, and collaborative workshop reports.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -39,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "A growing collection of your cool projects.",
+          description: "Selected projects in scientific machine learning, applied mathematics, computational modeling, data science, and applied artificial intelligence.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -51,18 +44,21 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/books/";
           },
-        },{id: "post-bridging-the-gap-a-guide-to-cognitive-clarity-and-execution",
-        
-          title: "Bridging the Gap: A Guide to Cognitive Clarity and Execution",
-        
-        description: "Ever feel like your brain has 50 tabs open but nothing is loading? We explore why we struggle to process literal meaning, why &#39;perfect&#39; ideas often lead to procrastination, and how to use cognitive hacks to bridge the gap between thinking and finally doing.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/cognitive-guide/";
-          
-        },
-      },{id: "books-steve-jobs",
+        },{id: "nav-teaching",
+          title: "Teaching",
+          description: "University mathematics teaching, educational resources, and instructional development.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-professional-development",
+          title: "Professional Development",
+          description: "Certifications, research training, faculty development, and ongoing professional learning.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/professional-development/";
+          },
+        },{id: "books-steve-jobs",
           title: 'Steve Jobs',
           description: "",
           section: "Books",handler: () => {
@@ -72,75 +68,54 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/ikigai/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
+            },},{id: "news-2023-year-only-month-day-shown-are-for-sorting-i-presented-a-poster-on-neural-models-of-two-dimensional-vortex-dynamics-at-the-siam-conference-on-applications-of-dynamical-systems-ds23-in-portland-research-amp-amp-publications",
+          title: '2023 — year only; month/day shown are for sorting. I presented a poster...',
           description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
+          section: "News",},{id: "news-2024-2025-role-period-month-day-shown-are-for-sorting-i-served-as-president-of-clarkson-university-s-sri-lankan-student-association-and-treasurer-of-its-graduate-student-association-people",
+          title: '2024–2025 — role period; month/day shown are for sorting. I served as President...',
           description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+          section: "News",},{id: "news-2024-year-only-month-day-shown-are-for-sorting-i-presented-a-poster-on-dynamics-and-learning-for-interacting-particle-systems-at-the-icerm-interacting-particle-systems-workshop-research-amp-amp-publications",
+          title: '2024 — year only; month/day shown are for sorting. I presented a poster...',
           description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
+          section: "News",},{id: "news-june-2025-month-only-day-shown-is-for-sorting-i-participated-in-the-siam-graduate-student-mathematical-modeling-camp-in-pomona-california-working-with-a-team-on-randomized-matrix-sketching-and-least-squares-methods-research-amp-amp-publications",
+          title: 'June 2025 — month only; day shown is for sorting. I participated in...',
+          description: "",
+          section: "News",},{id: "news-june-2025-month-only-day-shown-is-for-sorting-i-participated-in-the-mpi-siam-workshop-in-claremont-california-collaborating-with-vironix-on-evaluating-synthetic-chronic-kidney-disease-data-research-amp-amp-publications",
+          title: 'June 2025 — month only; day shown is for sorting. I participated in...',
+          description: "",
+          section: "News",},{id: "news-august-2026-month-only-day-shown-is-for-sorting-i-completed-my-ph-d-in-mathematics-at-clarkson-university-about",
+          title: 'August 2026 — month only; day shown is for sorting. I completed my...',
+          description: "",
+          section: "News",},{id: "news-my-first-author-preprint-simultaneous-inference-of-environmental-and-interaction-forces-in-collective-dynamics-coauthored-with-ming-zhong-and-james-m-greene-is-available-on-arxiv-research-amp-amp-publications",
+          title: 'My first-author preprint, Simultaneous inference of environmental and interaction forces in collective dynamics,...',
+          description: "",
+          section: "News",},{id: "news-september-2026-month-only-day-shown-is-for-sorting-i-began-my-appointment-as-adjunct-instructor-of-mathematics-at-clarkson-university-teaching",
+          title: 'September 2026 — month only; day shown is for sorting. I began my...',
+          description: "",
+          section: "News",},{id: "news-i-attended-the-keen-crescendo-faculty-development-workshop-at-clarkson-university-presented-by-dr-sidaard-gunasekaran-of-the-university-of-dayton-professional-development",
+          title: 'I attended the KEEN Crescendo Faculty Development Workshop at Clarkson University, presented by...',
+          description: "",
+          section: "News",},{id: "news-december-2026-month-only-day-shown-is-for-sorting-i-plan-to-participate-in-anyone-s-workbench-ai-in-two-hours-organized-by-the-clarkson-ai-institute-and-offered-december-7-and-8-attendance-has-not-yet-been-confirmed-professional-development",
+          title: 'December 2026 — month only; day shown is for sorting. I plan to...',
+          description: "",
+          section: "News",},{id: "projects-learning-governing-mechanisms-in-collective-dynamics",
+          title: 'Learning Governing Mechanisms in Collective Dynamics',
+          description: "Learning interaction kernels and environmental forces in collective dynamical systems from trajectory data.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project/";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/9_project/";
+              window.location.href = "/projects/learning-interaction-laws-collective-dynamics/";
             },},{
         id: 'social-cv',
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/cv.pdf", "_blank");
+          window.open("/assets/pdf/nipuni_de_silva_cv.pdf", "_blank");
         },
       },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%64%65%73%69%6C%76%72@%63%6C%61%72%6B%73%6F%6E.%65%64%75", "_blank");
+          window.open("mailto:%6E%69%70%75%6E%69%73%64%73%72@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-scholar',
@@ -169,13 +144,6 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://github.com/NipunideSilva", "_blank");
-        },
-      },{
-        id: 'social-rss',
-        title: 'RSS Feed',
-        section: 'Socials',
-        handler: () => {
-          window.open("/feed.xml", "_blank");
         },
       },{
         id: 'social-x',
