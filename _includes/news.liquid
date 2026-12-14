@@ -14,7 +14,19 @@
         {% else %}
           {% assign news_limit = news_size %}
         {% endif %}
+        {% assign previous_year = '' %}
         {% for item in news limit: news_limit %}
+          {% if include.group_by_year %}
+            {% assign item_year = item.date | date: '%Y' %}
+            {% if item_year != previous_year %}
+              <tr class="news-year">
+                <th colspan="2">
+                  <h2 id="news-{{ item_year }}">{{ item_year }}</h2>
+                </th>
+              </tr>
+              {% assign previous_year = item_year %}
+            {% endif %}
+          {% endif %}
           <tr>
             <th scope="row" style="width: 20%">
               {% if item.event_date and item.event_date_precision != 'day' %}
@@ -25,7 +37,8 @@
             </th>
             <td>
               {% if item.inline %}
-                {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
+                {% assign date_prefix = item.event_date | prepend: '<strong>' | append: '.</strong> ' %}
+                {{ item.content | remove: '<p>' | remove: '</p>' | remove_first: date_prefix | emojify }}
               {% else %}
                 <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
               {% endif %}

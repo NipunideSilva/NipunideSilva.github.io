@@ -1,0 +1,41 @@
+<figure
+  data-research-animation
+  data-animation-src="{{ include.path | relative_url }}"
+  data-animation-alt="{{ include.alt | escape }}"
+  data-animation-size="{{ include.size | escape }}"
+>
+  <a
+    id="{{ include.id }}-media"
+    href="{{ include.link | relative_url }}"
+    aria-describedby="{{ include.id }}-caption"
+    data-animation-link
+  >
+    <img
+      src="{{ include.poster | relative_url }}"
+      width="{{ include.width }}"
+      height="{{ include.height }}"
+      class="img-fluid"
+      alt="{{ include.poster_alt | escape }}"
+      loading="lazy"
+      decoding="async"
+      data-animation-poster
+    >
+  </a>
+  <div class="mt-2" data-animation-controls hidden>
+    <button
+      type="button"
+      class="btn btn-outline-primary btn-sm"
+      aria-controls="{{ include.id }}-media"
+      aria-describedby="{{ include.id }}-caption"
+      aria-pressed="false"
+      data-animation-toggle
+    >
+      Play animation ({{ include.size }})
+    </button>
+    <span class="small ml-2" role="status" aria-live="polite" data-animation-status></span>
+  </div>
+  <figcaption id="{{ include.id }}-caption" class="caption">{{ include.caption }}</figcaption>
+</figure>
+{% unless include.load_script == false %}
+  <script defer src="{{ '/assets/js/research-animation.js' | relative_url | bust_file_cache }}"></script>
+{% endunless %}

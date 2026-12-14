@@ -44,6 +44,35 @@ body.sticky-bottom-footer {
 // Main content flows naturally through container-mt-5 and Bootstrap grid classes
 // See _layouts/default.liquid and _includes/projects.liquid for examples
 
+// About: center the scientific demonstration beside the research-interest list.
+.research-interests-feature {
+  figure {
+    margin-bottom: 0;
+  }
+
+  [data-animation-toggle] {
+    display: block;
+    margin: 0 auto;
+  }
+
+  [data-animation-status] {
+    display: block;
+    margin-left: 0;
+  }
+}
+
+@media (min-width: 992px) {
+  .research-interests-feature > .research-interests-list {
+    flex: 0 0 55%;
+    max-width: 55%;
+  }
+
+  .research-interests-feature > .research-visual {
+    flex: 0 0 45%;
+    max-width: 45%;
+  }
+}
+
 /******************************************************************************
  * Publications
  ******************************************************************************/

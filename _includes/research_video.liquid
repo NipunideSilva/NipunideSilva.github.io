@@ -1,0 +1,38 @@
+<figure
+  data-research-video
+  data-video-src="{{ include.path | relative_url }}"
+  data-video-label="{{ include.alt | escape }}"
+>
+  <a
+    id="{{ include.id }}-media"
+    href="{{ include.link | relative_url }}"
+    aria-describedby="{{ include.id }}-caption"
+    data-video-link
+  >
+    <img
+      src="{{ include.poster | relative_url }}"
+      width="{{ include.width }}"
+      height="{{ include.height }}"
+      class="img-fluid"
+      alt="{{ include.poster_alt | escape }}"
+      loading="lazy"
+      decoding="async"
+      data-video-poster
+    >
+  </a>
+  <div class="mt-2" data-video-controls hidden>
+    <button
+      type="button"
+      class="btn btn-link btn-sm"
+      aria-controls="{{ include.id }}-media"
+      aria-describedby="{{ include.id }}-caption"
+      aria-label="Pause Levy animation"
+      data-animation-toggle
+    >
+      Pause
+    </button>
+    <span class="small ml-2" role="status" aria-live="polite" data-animation-status></span>
+  </div>
+  <figcaption id="{{ include.id }}-caption" class="caption">{{ include.caption }}</figcaption>
+</figure>
+<script defer src="{{ '/assets/js/research-video.js' | relative_url | bust_file_cache }}"></script>

@@ -9,13 +9,9 @@ nav_order: 7
 
 ## Teaching Philosophy
 
-My teaching approach emphasizes conceptual understanding, mathematical reasoning, computational thinking, and the ability to apply mathematical ideas to practical problems.
+My teaching emphasizes conceptual understanding, mathematical reasoning and computational thinking. Structured problem-solving, visualizations and interdisciplinary examples help students understand why mathematical methods work and how to apply them.
 
-I aim to help students understand not only how mathematical procedures work, but also why they work and how they connect to broader concepts. I incorporate structured problem-solving activities, mathematical visualizations, and interdisciplinary examples to make abstract ideas more accessible.
-
-My instructional development combines traditional mathematical approaches with computational tools and educational technology. I develop lecture materials, practice exercises, and visual resources that support independent learning and accommodate students with different academic backgrounds.
-
-As an applied mathematician and researcher, I seek to connect mathematical education with scientific inquiry, analytical thinking, and real-world applications.
+I combine mathematical explanation with computational tools and educational technology, developing lecture materials, exercises and visual resources that support independent learning across academic backgrounds. My research informs connections between mathematics, scientific inquiry and practical applications.
 
 ## Current Courses
 
@@ -43,31 +39,29 @@ An introduction to differential calculus and its applications, with basic ideas 
 
 ### Clarkson University
 
+**Graduate Teaching Assistant and Instructor — August 2019–August 2026.**
+
 **Course instruction**
 
-- **MA 41 — Co-Calculus I:** Fall 2021; Spring 2023; Spring 2024; Fall 2025.
-- **MA 42 — Co-Calculus II:** Fall 2022; Fall 2024.
+- **MA 41 — Co-Calculus I:** Fall 2025; Spring 2024; Spring 2023; Fall 2021.
+- **MA 42 — Co-Calculus II:** Fall 2024; Fall 2022.
 
 **Teaching assistance**
 
 Teaching-assistant experience includes Calculus I–III, Elementary Ordinary Differential Equations, and Numerical Methods.
 
-**Teaching recognition:** Graduate Student Teaching Award, Clarkson University, 2025.
+**Teaching recognition:** Graduate Teaching Assistant Award, Clarkson University, 2025.
 
 ### University of Kelaniya
 
-**Instructor, Department of Mathematics — 2018–2019**
-
-- **Course instruction:** Scientific Computing I using MATLAB; Elementary Ordinary Differential Equations; Discrete Mathematics for Computing.
-- **Teaching assistance:** Scientific Computing II using MATLAB.
+- **Temporary Lecturer — 2018:** Independent instruction in Elementary Ordinary Differential Equations.
+- **Teaching Assistant — 2017–2018:** Numerical Methods, Scientific Computing and Discrete Mathematics.
 
 ## Selected Educational Resources
 
-This collection is planned for public access as materials are reviewed and prepared. Selections will include lecture notes, mathematical visualizations, worksheets and practice materials, interdisciplinary applications, and computational demonstrations.
+Original lecture notes, visualizations, worksheets, interdisciplinary applications and computational demonstrations will be shared after review for public access.
 
 ## Educational Technology and Instructional Development
-
-My instructional development draws on the following tools and approaches:
 
 - **Mathematical communication:** LaTeX and mathematical visualization.
 - **Computational tools:** Python and MATLAB.

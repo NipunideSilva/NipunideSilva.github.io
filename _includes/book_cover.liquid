@@ -1,0 +1,27 @@
+{% assign item = include.book %}
+<figure class="cover">
+  <a class="cover-link" href="{{ item.url | relative_url }}">
+    {% if item.cover %}
+      <img alt="{{ item.title }} cover" src="{{ item.cover | prepend: page.covers | relative_url }}" style="height:200px">
+    {% elsif item.olid %}
+      <img alt="{{ item.title }} cover" src="https://covers.openlibrary.org/b/olid/{{ item.olid }}-L.jpg?default=false" style="height:200px">
+    {% elsif item.isbn %}
+      <img alt="{{ item.title }} cover" src="https://covers.openlibrary.org/b/isbn/{{ item.isbn }}-L.jpg?default=false" style="height:200px">
+    {% endif %}
+    {% if item.status %}
+      {% assign statuses = 'abandoned,finished,interested,paused,queued,reading,reread' | split: ',' %}
+      {% assign status = item.status | downcase | strip %}
+      {% assign status_label = status %}
+      {% if status == 'completed' %}
+        {% assign status = 'finished' %}
+      {% endif %}
+      {% if statuses contains status %}
+        <figcaption class="{{ status | downcase }}">{{ status_label | upcase }}</figcaption>
+      {% else %}
+        <figcaption class="uncategorized">UNCATEGORIZED</figcaption>
+      {% endif %}
+    {% else %}
+      <figcaption class="uncategorized">UNCATEGORIZED</figcaption>
+    {% endif %}
+  </a>
+</figure>

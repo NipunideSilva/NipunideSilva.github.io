@@ -5,6 +5,6 @@ permalink: /news/
 description: Research, career, teaching, and professional development milestones.
 ---
 
-Milestones in research, teaching, and professional development, listed newest first.
+Research, teaching and professional milestones.
 
-{% include news.liquid %}
+{% include news.liquid group_by_year=true %}

@@ -115,9 +115,8 @@ cv:
     Research Experience:
       - bullet: >-
           **Doctoral Researcher — Clarkson University.** **Collective dynamics research; Ph.D. completed August 4, 2026. First
-          author and lead computational developer.** Developed mathematical learning methods and computational implementations
-          for simultaneous inference of interaction laws and environmental or intra-agent forces. The collaborative
-          framework combines structured dynamical models, variational learning and mechanism selection.
+          author and lead computational developer.** Joint inference of interaction laws and environmental or intra-agent
+          forces using structured dynamical models, variational learning and mechanism selection.
       - bullet: |-
           **Shared intellectual contributions**
 

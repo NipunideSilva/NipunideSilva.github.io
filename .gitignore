@@ -20,3 +20,7 @@ vendor
 /MACHINE_LEARNING_DATA_SCIENCE_RESUME_DRAFT.md
 /career_documents/
 /PORTFOLIO_PLAN.md
+
+# Original research GIFs stay local; publish the optimized delivery assets.
+/assets/video/test_true_vs_learned_animation_nonparametric.gif
+/assets/video/Levy_test_true_vs_learned_animation_nonparametric.gif

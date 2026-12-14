@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Applied Mathematician & Scientific Machine Learning Researcher
 
@@ -9,7 +9,12 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
 
-selected_papers: false # Selected Research below uses the existing bibliography renderer with a single-record query.
+professional_identity: |
+  **Adjunct Instructor of Mathematics, Clarkson University**
+
+  Ph.D. in Mathematics, Clarkson University, August, 2026
+
+selected_papers: false # The featured research below links to the published case study.
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -22,48 +27,60 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-**Adjunct Instructor of Mathematics, Clarkson University** — appointed September 15, 2026.
+### About Me
 
-Ph.D. in Mathematics, Clarkson University, August 4, 2026
+I develop mathematical and computational methods to discover the governing mechanisms of complex systems from observational data. My research centers on scientific machine learning and data-driven dynamical systems, particularly the joint inference of interaction laws and environmental forces in interacting particle systems.
 
-## About Me
+I connect interpretable models with numerical evaluation and applications in science and industry. Alongside research, I teach university-level mathematics.
 
-I am an applied mathematician with a Ph.D. in Mathematics from Clarkson University, specializing in scientific machine learning, data-driven dynamical systems, and computational modeling. I currently serve as an Adjunct Instructor of Mathematics at Clarkson University.
+### Research Interests
 
-My research focuses on developing mathematical and computational methods to discover the governing mechanisms of complex systems from observational data. In particular, my doctoral research investigates the simultaneous inference of interaction laws and environmental forces in interacting particle systems, combining dynamical systems theory, statistical learning, and numerical analysis.
-
-I am interested in developing interpretable and reliable computational models that connect mathematical theory with practical applications. My broader technical experience includes scientific computing, nonlinear system identification, model reduction, machine learning, and statistical inference.
-
-Alongside my research, I teach university-level mathematics and develop educational resources that emphasize mathematical reasoning, visualization, and applications across disciplines.
-
-My professional interests span applied mathematical research, scientific machine learning, quantitative modeling, and research-oriented applications in science and industry.
-
-## Research Interests
-
-- Scientific Machine Learning
-- Data-Driven Dynamical Systems
-- Inverse Problems and System Identification
-- Interacting Particle Systems and Collective Dynamics
-- Numerical Analysis and Scientific Computing
-- Statistical Learning and Model Reduction
-
-## Selected Research
-
-**Preprint — under review (2026).** I am the first author and lead computational developer of this collaborative research with Ming Zhong and James M. Greene. I led the research software and computational implementation; research design and writing involved substantial contributions from both collaborators.
-
-<div class="publications">
-{% bibliography --group_by none --query @*[key=desilva2026learning]* %}
+<div class="row research-interests-feature align-items-center mb-2">
+  <div class="col-12 research-interests-list">
+    <ul>
+      <li>Scientific Machine Learning</li>
+      <li>Data-Driven Dynamical Systems</li>
+      <li>Inverse Problems and System Identification</li>
+      <li>Interacting Particle Systems and Collective Dynamics</li>
+      <li>Numerical Analysis and Scientific Computing</li>
+      <li>Statistical Learning and Model Reduction</li>
+    </ul>
+  </div>
+  <div class="col-12 research-visual text-center mt-3 mt-lg-0">
+    {%
+      include research_video.liquid
+      id="featured-levy"
+      path="assets/video/projects/collective-dynamics/levy-true-versus-learned.mp4"
+      poster="assets/img/projects/collective-dynamics/levy-nonparametric-static.png"
+      link="/projects/learning-interaction-laws-collective-dynamics/"
+      width="1980"
+      height="1980"
+      alt="True (blue) and nonparametrically learned (orange) Levy model trajectories, with coordinate axes, time label, direction markers and legend."
+      poster_alt="Static final frame at t = 4.25: true (blue) and nonparametrically learned (orange) Levy model trajectories, with coordinate axes and legend."
+      caption="Levy model: true versus learned trajectories."
+    %}
+  </div>
 </div>
 
-[Read the preprint on arXiv](https://arxiv.org/abs/2608.25181) · [Research software on GitHub](https://github.com/NipunideSilva/Collective-Dynamics-Learning-Algorithms)
+### Selected Research
+
+<span id="desilva2026learning"></span>
+
+#### [Learning Governing Mechanisms in Collective Dynamics]({{ '/projects/learning-interaction-laws-collective-dynamics/' | relative_url }})
+
+I am the first author and lead computational developer of this research, with shared research design and writing contributions from Ming Zhong and James M. Greene.
+
+**Preprint — under review.** [Read on arXiv](https://arxiv.org/abs/2608.25181) · [Research software](https://github.com/NipunideSilva/Collective-Dynamics-Learning-Algorithms)
 
 ## Technical Expertise
 
 - **Applied Mathematics and Numerical Methods:** Dynamical systems, inverse problems, system identification, variational methods, B-splines, numerical linear algebra, least squares, SVD, pseudoinverse methods, numerical simulation, and error analysis.
-- **Machine Learning and Data Analysis:** Nonparametric and semi-parametric estimation, model selection, Sparse Identification of Nonlinear Dynamics (SINDy), Neural ODEs, Dynamic Mode Decomposition (DMD), model reduction, PCA, ICA, FDA, classification, and geospatial data analysis.
+- **Machine Learning and Data Analysis:** Nonparametric and semi-parametric estimation, model selection, Sparse Identification of Nonlinear Dynamics (SINDy), Neural ODEs, Dynamic Mode Decomposition (DMD), model reduction, PCA, ICA, FDA, and classification.
 - **Programming and Scientific Computing:** Python, MATLAB, R, Julia, NumPy, SciPy, PyTorch, Matplotlib, Jupyter, Git, LaTeX, and Python package development.
 
-## Contact
+[Full academic CV and résumé downloads]({{ '/cv/' | relative_url }}).
+
+### Contact
 
 - **Primary (personal):** [nipunisdsr@gmail.com](mailto:nipunisdsr@gmail.com)
 - **Secondary (university):** [nrammini@clarkson.edu](mailto:nrammini@clarkson.edu)

@@ -65,7 +65,7 @@ layout: default
         <!-- Header/Contact Information -->
         {% if cv.name or cv.label or cv.location or cv.email or cv.phone or cv.website %}
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">Contact Information</h3>
+            <h3 id="contact-information-heading" class="card-title font-weight-medium">Contact Information</h3>
             <table class="table table-cv table-sm table-borderless">
               {% if cv.name %}
                 <tr>
@@ -133,7 +133,7 @@ layout: default
         <!-- Summary -->
         {% if cv.summary %}
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">Professional Summary</h3>
+            <h3 id="professional-summary-heading" class="card-title font-weight-medium">Professional Summary</h3>
             <p>{{ cv.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
           </div>
         {% endif %}
@@ -167,7 +167,21 @@ layout: default
 
           <a class="anchor" id="{{ section_title | slugify }}"></a>
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ section_title }}</h3>
+            {% assign navigation_title = section_title %}
+            {% if section_title == 'Academic Appointments' %}
+              {% assign navigation_title = 'Appointments' %}
+            {% elsif section_title == 'Professional Development and Research Training' %}
+              {% assign navigation_title = 'Professional Development' %}
+            {% elsif section_title == 'Leadership and Academic Service' %}
+              {% assign navigation_title = 'Leadership & Service' %}
+            {% endif %}
+            <h3
+              id="{{ section_title | slugify }}-heading"
+              data-toc-text="{{ navigation_title | escape }}"
+              class="card-title font-weight-medium"
+            >
+              {{ section_title }}
+            </h3>
             <div>
               {% if section_title == 'Education' %}
                 {% assign entries = section_entries %}
