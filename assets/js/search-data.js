@@ -4,7 +4,7 @@ const ninja = document.querySelector('ninja-keys');
 // add the home and posts menu items
 ninja.data = [{
     id: "nav-about",
-    title: "about",
+    title: "About",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
@@ -31,7 +31,7 @@ ninja.data = [{
             window.location.href = "/people/";
           },
         },{id: "nav-projects",
-          title: "projects",
+          title: "Projects",
           description: "Selected projects in scientific machine learning, applied mathematics, computational modeling, data science, and applied artificial intelligence.",
           section: "Navigation",
           handler: () => {
@@ -58,7 +58,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/professional-development/";
           },
-        },{id: "books-steve-jobs",
+        },{id: "books-atomic-habits",
+          title: 'Atomic Habits',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/atomic-habits/";
+            },},{id: "books-steve-jobs",
           title: 'Steve Jobs',
           description: "",
           section: "Books",handler: () => {
@@ -68,6 +73,26 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/ikigai/";
+            },},{id: "books-that-will-never-work-the-birth-of-netflix-and-the-amazing-life-of-an-idea",
+          title: 'That Will Never Work: The Birth of Netflix and the Amazing Life of...',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/that-will-never-work/";
+            },},{id: "books-the-21-irrefutable-laws-of-leadership",
+          title: 'The 21 Irrefutable Laws of Leadership',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the-21-irrefutable-laws-of-leadership/";
+            },},{id: "books-the-art-of-negotiation-how-to-improvise-agreement-in-a-chaotic-world",
+          title: 'The Art of Negotiation: How to Improvise Agreement in a Chaotic World',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the-art-of-negotiation/";
+            },},{id: "books-the-psychology-of-money",
+          title: 'The Psychology of Money',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the-psychology-of-money/";
             },},{id: "news-2023-i-presented-a-poster-on-neural-models-of-two-dimensional-vortex-dynamics-at-the-siam-conference-on-applications-of-dynamical-systems-ds23-in-portland-research-amp-amp-publications",
           title: '2023. I presented a poster on neural models of two-dimensional vortex dynamics at...',
           description: "",
