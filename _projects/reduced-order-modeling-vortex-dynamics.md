@@ -32,8 +32,10 @@ Here $\mathbf r_i$ is a vortex position and $\Gamma_j$ its circulation. This is 
 My Python implementation learned an autonomous vector field,
 
 $$
-\dot{\mathbf y}=f_\theta(\mathbf y),\qquad
-\mathbf y=(x_1,\ldots,x_4,y_1,\ldots,y_4)\in\mathbb R^8.
+\begin{aligned}
+\dot{\mathbf y}&=f_\theta(\mathbf y), \\
+\mathbf y&=(x_1,\ldots,x_4,y_1,\ldots,y_4)\in\mathbb R^8.
+\end{aligned}
 $$
 
 The learning models use fully connected ReLU networks, a Dopri5 ODE solver, mean absolute coordinate error and RMSprop optimization. Network-width experiments examined hidden-layer capacity; widths such as 50, 200, 400 and 800 are **neuron counts**, not reduced physical-state dimensions.

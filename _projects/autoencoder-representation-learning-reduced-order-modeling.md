@@ -28,8 +28,10 @@ I independently developed and implemented the Python/TensorFlow–Keras autoenco
 An encoder maps an observation to a lower-dimensional representation; a decoder reconstructs the observation:
 
 $$
-z=E_\theta(x)\in\mathbb R^k,\qquad
-\hat x=D_\phi(z)\in\mathbb R^d,\quad k<d.
+\begin{aligned}
+z&=E_\theta(x)\in\mathbb R^k, \\
+\hat x&=D_\phi(z)\in\mathbb R^d,\quad k<d.
+\end{aligned}
 $$
 
 The networks minimize mean squared reconstruction error,
@@ -46,9 +48,11 @@ Dense networks used tanh, ReLU, sigmoid or linear layers, mostly Adam optimizati
 The intended continuous-time framework was
 
 $$
-z(0)=E_\theta(x(0)),\qquad
-\frac{dz(t)}{dt}=f_\psi(z(t)),\qquad
-\hat x(t)=D_\phi(z(t)).
+\begin{aligned}
+z(0)&=E_\theta(x(0)), \\
+\frac{dz(t)}{dt}&=f_\psi(z(t)), \\
+\hat x(t)&=D_\phi(z(t)).
+\end{aligned}
 $$
 
 Here $x(t)\in\mathbb R^d$, $z(t)\in\mathbb R^k$ with $k<d$, and $\theta,\psi,\phi$ denote encoder, latent-dynamics and decoder parameters. **The latent evolution equation describes the intended extension; the reviewed presentations and notebooks do not establish an integrated forecasting implementation.** The notebook results evaluate direct reconstruction $D_\phi(E_\theta(x))$.
