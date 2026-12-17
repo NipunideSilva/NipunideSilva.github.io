@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="550" viewBox="0 0 380 550" role="img" aria-labelledby="title desc">
+  <title id="title">Intended encoder, latent Neural ODE and decoder framework</title>
+  <desc id="desc">Solid encoder and decoder boxes denote investigated compression and reconstruction. The dashed latent Neural ODE box and connecting arrows denote the unverified integrated continuous-time extension. An integrated reduced-order forecast is not established by the reviewed artifacts.</desc>
+  <rect width="380" height="550" fill="white"/>
+  <g font-family="sans-serif" fill="#222" text-anchor="middle">
+    <text x="190" y="26" font-size="17" font-weight="bold">Intended framework — conceptual</text>
+    <text x="190" y="55" font-size="17">System state x(0)</text>
+    <path d="M190 65 V83" stroke="#333333" stroke-width="2"/>
+    <path d="M65,90 h250 v2 h-250 Z M65,153 h250 v2 h-250 Z M65,90 h2 v65 h-2 Z M313,90 h2 v65 h-2 Z" fill="#333333"/>
+    <text x="190" y="116" font-size="18">Encoder E</text>
+    <text x="190" y="141" font-size="15">Compression results presented</text>
+    <text x="190" y="183" font-size="17">Latent state z(0) = E(x(0))</text>
+    <path d="M190 193 V216" stroke="#333333" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M65,224 h7 v2 h-7 Z M65,309 h7 v2 h-7 Z M77,224 h7 v2 h-7 Z M77,309 h7 v2 h-7 Z M89,224 h7 v2 h-7 Z M89,309 h7 v2 h-7 Z M101,224 h7 v2 h-7 Z M101,309 h7 v2 h-7 Z M113,224 h7 v2 h-7 Z M113,309 h7 v2 h-7 Z M125,224 h7 v2 h-7 Z M125,309 h7 v2 h-7 Z M137,224 h7 v2 h-7 Z M137,309 h7 v2 h-7 Z M149,224 h7 v2 h-7 Z M149,309 h7 v2 h-7 Z M161,224 h7 v2 h-7 Z M161,309 h7 v2 h-7 Z M173,224 h7 v2 h-7 Z M173,309 h7 v2 h-7 Z M185,224 h7 v2 h-7 Z M185,309 h7 v2 h-7 Z M197,224 h7 v2 h-7 Z M197,309 h7 v2 h-7 Z M209,224 h7 v2 h-7 Z M209,309 h7 v2 h-7 Z M221,224 h7 v2 h-7 Z M221,309 h7 v2 h-7 Z M233,224 h7 v2 h-7 Z M233,309 h7 v2 h-7 Z M245,224 h7 v2 h-7 Z M245,309 h7 v2 h-7 Z M257,224 h7 v2 h-7 Z M257,309 h7 v2 h-7 Z M269,224 h7 v2 h-7 Z M269,309 h7 v2 h-7 Z M281,224 h7 v2 h-7 Z M281,309 h7 v2 h-7 Z M293,224 h7 v2 h-7 Z M293,309 h7 v2 h-7 Z M305,224 h7 v2 h-7 Z M305,309 h7 v2 h-7 Z M65,224 h2 v7 h-2 Z M313,224 h2 v7 h-2 Z M65,236 h2 v7 h-2 Z M313,236 h2 v7 h-2 Z M65,248 h2 v7 h-2 Z M313,248 h2 v7 h-2 Z M65,260 h2 v7 h-2 Z M313,260 h2 v7 h-2 Z M65,272 h2 v7 h-2 Z M313,272 h2 v7 h-2 Z M65,284 h2 v7 h-2 Z M313,284 h2 v7 h-2 Z M65,296 h2 v7 h-2 Z M313,296 h2 v7 h-2 Z M65,308 h2 v3 h-2 Z M313,308 h2 v3 h-2 Z" fill="#333333"/>
+    <text x="190" y="250" font-size="18">Latent Neural ODE</text>
+    <text x="190" y="276" font-size="17">dz/dt = f(z)</text>
+    <text x="190" y="299" font-size="15" font-weight="bold">Workflow not verified</text>
+    <text x="190" y="340" font-size="17">Predicted latent state z(t)</text>
+    <path d="M190 350 V373" stroke="#333333" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M65,381 h250 v2 h-250 Z M65,444 h250 v2 h-250 Z M65,381 h2 v65 h-2 Z M313,381 h2 v65 h-2 Z" fill="#333333"/>
+    <text x="190" y="407" font-size="18">Decoder D</text>
+    <text x="190" y="432" font-size="15">Reconstruction results presented</text>
+    <path d="M190 451 V470" stroke="#333333" stroke-width="2"/>
+    <text x="190" y="496" font-size="17">Reconstructed state D(z(t))</text>
+    <text x="190" y="526" font-size="13">Solid: direct reconstruction results were presented.</text>
+    <text x="190" y="545" font-size="13">Dashed: integrated workflow is not verified here.</text>
+  <path d="M185,78 L195,78 L190,86 Z" fill="#333333"/>
+  <path d="M185,211 L195,211 L190,219 Z" fill="#333333"/>
+  <path d="M185,368 L195,368 L190,376 Z" fill="#333333"/>
+  <path d="M185,465 L195,465 L190,473 Z" fill="#333333"/>
+  </g>
+</svg>

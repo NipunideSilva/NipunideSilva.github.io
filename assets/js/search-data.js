@@ -123,11 +123,31 @@ ninja.data = [{
           section: "News",},{id: "news-attended-the-clarkson-ai-institute-s-anyone-s-workbench-ai-in-two-hours-workshop-exploring-ai-agents-workflow-automation-and-human-in-the-loop-system-design-professional-development",
           title: 'Attended the Clarkson AI Institute’s Anyone’s Workbench: AI in Two Hours workshop, exploring...',
           description: "",
-          section: "News",},{id: "projects-learning-governing-mechanisms-in-collective-dynamics",
+          section: "News",},{id: "projects-autoencoder-based-reduced-order-modeling-toward-latent-space-neural-odes",
+          title: 'Autoencoder-Based Reduced-Order Modeling: Toward Latent-Space Neural ODEs',
+          description: "Exploratory encoder–decoder models for geometric and dynamical data, motivated by reduced-order Neural ODE modeling.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/autoencoder-representation-learning-reduced-order-modeling/";
+            },},{id: "projects-learning-governing-mechanisms-in-collective-dynamics",
           title: 'Learning Governing Mechanisms in Collective Dynamics',
           description: "Learning interaction kernels and environmental forces in collective dynamical systems from trajectory data.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/learning-interaction-laws-collective-dynamics/";
+            },},{id: "projects-synthetic-healthcare-data-analysis-mpi-siam-2025",
+          title: 'Synthetic Healthcare Data Analysis — MPI–SIAM 2025',
+          description: "Domain-aware evaluation of synthetic data using proxy discriminators and the Nick–Nipuni weighting scheme.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/machine-learning-healthcare-decision-support/";
+            },},{id: "projects-randomized-matrix-sketching-and-least-squares-methods-for-classification-problems",
+          title: 'Randomized Matrix Sketching and Least Squares Methods for Classification Problems',
+          description: "Johnson–Lindenstrauss embeddings, randomized matrix sketching and least-squares classification for high-dimensional data.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/randomized-linear-algebra-scalable-learning/";
+            },},{id: "projects-learning-two-dimensional-vortex-dynamics-with-neural-odes",
+          title: 'Learning Two-Dimensional Vortex Dynamics with Neural ODEs',
+          description: "Neural ODE learning of point-vortex trajectories, network-width experiments and historical prediction results.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/reduced-order-modeling-vortex-dynamics/";
             },},{
         id: 'social-cv',
         title: 'CV',
