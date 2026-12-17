@@ -9,13 +9,13 @@ nav_order: 3
 
 ## Research Overview
 
-I develop mathematical and computational methods for learning dynamical systems from observational data. My completed doctoral research studies the joint recovery of interaction laws and environmental forces, emphasizing interpretable models and numerical evaluation.
+My overarching research theme is **data-driven modeling of dynamical systems**. My completed doctoral research studies the joint recovery of interaction laws and environmental forces, emphasizing interpretable models and numerical evaluation.
 
 ## Research Areas
 
 - <span id="learning-collective-dynamics"></span>**Learning Collective Dynamics:** Joint inference of interaction kernels and environmental forces in interacting particle systems using structured dynamical models, B-splines and variational least squares.
 - <span id="scientific-machine-learning-and-system-identification"></span>**Scientific Machine Learning and System Identification:** Data-driven equation discovery guided by mathematical structure, with broader technical experience in neural ODEs and SINDy.
-- <span id="computational-mathematics-and-model-reduction"></span>**Computational Mathematics and Model Reduction:** Earlier research on vortex dynamics and reduced-order models, complemented by collaborative randomized numerical linear algebra.
+- <span id="computational-mathematics-and-model-reduction"></span>**Computational Mathematics and Model Reduction:** Direct Neural ODE models of vortex dynamics, exploratory autoencoder compression and reconstruction, and collaborative randomized numerical linear algebra.
 - <span id="applied-mathematical-and-statistical-modeling"></span>**Applied Mathematical and Statistical Modeling:** Collaborative evaluation of synthetic healthcare data and variability in clinician assessments.
 
 ## Publications & Preprints
@@ -34,8 +34,11 @@ The research manuscript is publicly available as a **Preprint — under review**
 
 - **[James M. Greene](https://jamesgreenelab.org/)** — Doctoral Advisor, Clarkson University.
 - **[Ming Zhong](https://mingjzhong.github.io/)** — Research Collaborator, University of Houston.
+- **Marko Budišić** — Guidance for the vortex dynamics and autoencoder investigations, 2022–2023.
 
-I am the first author and lead computational developer of the collective-dynamics research; conceptualization, mathematical formulation and writing were shared with both collaborators. See [People]({{ '/people/' | relative_url }}) for their profiles and research-program connections.
+I am the first author and lead computational developer of the collective-dynamics research; conceptualization, mathematical formulation and writing were shared with James M. Greene and Ming Zhong. See [People]({{ '/people/' | relative_url }}) for their profiles and research-program connections.
+
+The 2022–2023 investigations preceded a distinct doctoral collective-dynamics project under James M. Greene, begun after Marko Budišić’s departure, with Ming Zhong as collaborator. They share a data-driven dynamical-systems theme; the doctoral project is not presented as a methodological extension of the autoencoder experiments.
 
 ## Talks & Posters
 
@@ -61,6 +64,14 @@ I am the first author and lead computational developer of the collective-dynamic
 {% bibliography --group_by none --query @misc[key=desilva2023clarkson]* %}
 {% bibliography --group_by none --query @misc[key=desilva2022clarkson]* %}
 </div>
+
+{% assign vortex_case = site.projects | where: 'path', '_projects/reduced-order-modeling-vortex-dynamics.md' | first %}
+{% assign autoencoder_case = site.projects | where: 'path', '_projects/autoencoder-representation-learning-reduced-order-modeling.md' | first %}
+{% if vortex_case or autoencoder_case %}
+**Related case studies:**
+{% if vortex_case %}[Vortex dynamics]({{ vortex_case.url | relative_url }}) — SIAM DS23 poster and March 2023 Neural ODE seminar.{% endif %}
+{% if autoencoder_case %}[Autoencoder representation learning]({{ autoencoder_case.url | relative_url }}) — October 2022 MA 725 results.{% endif %}
+{% endif %}
 
 ## Research Programs & Industry Collaborations
 

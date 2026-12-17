@@ -96,7 +96,7 @@ cv:
           Mathematics (SIAM)
         releaseDate: "2025"
         url: https://www.siam.org/media/coxjdvkn/2025vironix_final.pdf
-        summary: "[Collaborative code](https://github.com/Harbour-N/Vironix_MPI_2025)"
+        summary: "[Collaborative code](https://github.com/Harbour-N/Vironix_MPI_2025) · [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ji2NkgcAAAAJ&citation_for_view=Ji2NkgcAAAAJ:u5HHmVD_uO8C)"
       - title: Randomized Matrix Sketching and Least Squares Methods for Classification Problems
         authors:
           - Lander Besabe
@@ -111,7 +111,7 @@ cv:
         publisher: SIAM Graduate Student Mathematical Modeling Camp (GSMMC) report
         releaseDate: "2025"
         url: https://www.siam.org/media/42tb0vd0/gsmmc2025_matrixskectching.pdf
-        summary: "Mentor: Henry Boateng."
+        summary: "Mentor: Henry Boateng. [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ji2NkgcAAAAJ&citation_for_view=Ji2NkgcAAAAJ:u-x6o8ySG0sC)"
     Research Experience:
       - bullet: >-
           **Doctoral Researcher — Clarkson University.** **Collective dynamics research; Ph.D. completed August 4, 2026. First
@@ -136,10 +136,11 @@ cv:
           - Produced scientific figures and visualizations.
           - Led manuscript preparation alongside substantial collaborative writing contributions.
       - bullet: >-
-          **Vortex dynamics and model reduction — Clarkson University.** **Summer 2022.** Investigated data-driven
-          representations of two-dimensional vortex dynamics with Marko Budišić using autoencoders, principal component
-          analysis (PCA) and neural ordinary differential equations (ODEs); related SIAM Conference on Applications
-          of Dynamical Systems (DS23) poster, 2023.
+          **Vortex dynamics and model reduction — Clarkson University.** **2022–2023, under Marko Budišić’s guidance.**
+          Led Python Neural ODE modeling and evaluation using his trajectory dataset. Independently implemented exploratory
+          autoencoders; presented compression/reconstruction at Clarkson (October 2022).
+          Only direct Neural ODE results were presented at SIAM DS23 (2023); the integrated latent workflow was not
+          demonstrated by that deadline.
       - bullet: >-
           **Dynamic Mode Decomposition and tidal modeling.** **Summer 2021.** Studied tidal patterns and short-horizon
           forecasting in the Strait of Gibraltar using Dynamic Mode Decomposition (DMD) of simulated sea-surface data
@@ -155,8 +156,9 @@ cv:
           work for classification; Henry Boateng served as mentor.
       - bullet: >-
           **MPI–SIAM Workshop / Vironix Health — June 2025.** Participant and report coauthor, Claremont, California.
-          The multidisciplinary team studied evaluation of synthetic chronic kidney disease data and variability in
-          clinician assessments.
+          Co-developed the Nick–Nipuni weighting scheme with Nicholas Harbour for domain-aware combination of proxy
+          discriminator scores. Worked with Sucharitha Dodamgodage and Nicholas Harbour on the Boot Approach and
+          virtual-clinician comparison (§§9.2–9.3); the initial Euclidean weighting was unsuccessful.
     Talks & Posters:
       - bullet: |-
           **Conference talk**

@@ -29,9 +29,9 @@ latest_posts:
 
 ### About Me
 
-I develop mathematical and computational methods to discover the governing mechanisms of complex systems from observational data. My research centers on scientific machine learning and data-driven dynamical systems, particularly the joint inference of interaction laws and environmental forces in interacting particle systems.
+My research centers on data-driven modeling of dynamical systems. I develop mathematical and computational methods to discover governing mechanisms from observations, with a focus on interpretable models and numerical evaluation.
 
-I connect interpretable models with numerical evaluation and applications in science and industry. Alongside research, I teach university-level mathematics.
+In 2022–2023, I investigated Neural ODEs and autoencoders under Marko Budišić’s guidance. Following his departure, I began a distinct doctoral project on collective dynamics under James M. Greene, with Ming Zhong as a research collaborator. Alongside research, I teach university-level mathematics.
 
 ### Research Interests
 
