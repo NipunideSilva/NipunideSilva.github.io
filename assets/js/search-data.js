@@ -158,6 +158,11 @@ ninja.data = [{
           description: "Neural ODE learning of point-vortex trajectories, network-width experiments and historical prediction results.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/reduced-order-modeling-vortex-dynamics/";
+            },},{id: "projects-sparse-identification-of-interaction-laws-in-collective-dynamics",
+          title: 'Sparse Identification of Interaction Laws in Collective Dynamics',
+          description: "An independent Python implementation of SINDy for exploratory equation discovery and interaction-kernel identification.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/sparse-identification-nonlinear-dynamics/";
             },},{id: "projects-dynamic-mode-decomposition-of-strait-of-gibraltar-surface-currents",
           title: 'Dynamic Mode Decomposition of Strait of Gibraltar Surface Currents',
           description: "SVD, spectral analysis and autonomous temporal continuation of simulated surface currents.",
