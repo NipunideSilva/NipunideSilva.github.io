@@ -9,7 +9,7 @@ nav_order: 3
 
 ## Research Overview
 
-My overarching research theme is **data-driven modeling of dynamical systems**. My completed doctoral research studies the joint recovery of interaction laws and environmental forces, emphasizing interpretable models and numerical evaluation.
+I develop mathematical and computational methods for learning dynamical systems from observational data. My completed doctoral research studies the joint recovery of interaction laws and environmental forces, emphasizing interpretable models and numerical evaluation.
 
 ## Research Areas
 
@@ -37,8 +37,6 @@ The research manuscript is publicly available as a **Preprint — under review**
 - **Marko Budišić** — Guidance for the vortex dynamics and autoencoder investigations, 2022–2023.
 
 I am the first author and lead computational developer of the collective-dynamics research; conceptualization, mathematical formulation and writing were shared with James M. Greene and Ming Zhong. See [People]({{ '/people/' | relative_url }}) for their profiles and research-program connections.
-
-The 2022–2023 investigations preceded a distinct doctoral collective-dynamics project under James M. Greene, begun after Marko Budišić’s departure, with Ming Zhong as collaborator. They share a data-driven dynamical-systems theme; the doctoral project is not presented as a methodological extension of the autoencoder experiments.
 
 ## Talks & Posters
 
