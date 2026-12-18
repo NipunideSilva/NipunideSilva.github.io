@@ -128,6 +128,16 @@ ninja.data = [{
           description: "Exploratory encoder–decoder models for geometric and dynamical data, motivated by reduced-order Neural ODE modeling.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/autoencoder-representation-learning-reduced-order-modeling/";
+            },},{id: "projects-geospatial-analysis-and-animated-visualization-of-educational-attainment",
+          title: 'Geospatial Analysis and Animated Visualization of Educational Attainment',
+          description: "R-based Census data acquisition, spatial sampling and animated dot-density maps of educational attainment in St. Lawrence County, New York.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/geospatial-educational-attainment-analysis/";
+            },},{id: "projects-hierarchical-bayesian-modeling-of-covid-19-mortality",
+          title: 'Hierarchical Bayesian Modeling of COVID-19 Mortality',
+          description: "Collaborative graduate-coursework modeling of reported death counts with Poisson–Gamma models and MCMC diagnostics.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/hierarchical-bayesian-mortality-modeling/";
             },},{id: "projects-learning-governing-mechanisms-in-collective-dynamics",
           title: 'Learning Governing Mechanisms in Collective Dynamics',
           description: "Learning interaction kernels and environmental forces in collective dynamical systems from trajectory data.",
@@ -148,6 +158,11 @@ ninja.data = [{
           description: "Neural ODE learning of point-vortex trajectories, network-width experiments and historical prediction results.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/reduced-order-modeling-vortex-dynamics/";
+            },},{id: "projects-dynamic-mode-decomposition-of-strait-of-gibraltar-surface-currents",
+          title: 'Dynamic Mode Decomposition of Strait of Gibraltar Surface Currents',
+          description: "SVD, spectral analysis and autonomous temporal continuation of simulated surface currents.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/tidal-dynamics-forecasting/";
             },},{
         id: 'social-cv',
         title: 'CV',
