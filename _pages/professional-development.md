@@ -51,7 +51,7 @@ See [Educational Technology and Instructional Development]({{ '/teaching/#educat
 
 ### CS 329Z: Engineering AI Agents
 
-**Stanford University — Fall 2026 course materials | Independent Study — In Progress.**
+**Stanford University — Fall 2026 course materials \| Independent Study — In Progress.**
 
 Exploring agentic AI systems, retrieval-augmented generation (RAG), tool integration, agent workflows and system evaluation.
 
