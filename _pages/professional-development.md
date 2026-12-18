@@ -49,6 +49,14 @@ See [Educational Technology and Instructional Development]({{ '/teaching/#educat
 
 **Independent technical study — In progress.** Transformer implementation and work toward reproducing results from [Attention Is All You Need](https://arxiv.org/abs/1706.03762).
 
+### CS 329Z: Engineering AI Agents
+
+**Stanford University — Fall 2026 course materials | Independent Study — In Progress.**
+
+Exploring agentic AI systems, retrieval-augmented generation (RAG), tool integration, agent workflows and system evaluation.
+
+[Course Schedule & Learning Materials](https://cs329z.stanford.edu/index.html#schedule)
+
 ### AI-Assisted Assessment Design
 
 Exploration of the AI Assessment Scale (AIAS).
