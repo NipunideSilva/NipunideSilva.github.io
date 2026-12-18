@@ -9,7 +9,9 @@ published: true
 case_study_status: content_approved
 research_period: "2022–2023"
 project_status: historical_research_presented_2023
-repository_release_status: preparation_pending_permissions_and_provenance
+repository_release_status: released
+repository_released: true
+repository_url: https://github.com/NipunideSilva/Learning-the-Two-Dimensional-Vortex-Dynamics
 ---
 
 ## Research Motivation
@@ -114,6 +116,10 @@ The companion investigation contains independently implemented autoencoder compr
 
 ## Research Resources
 
+{% if page.repository_released %}
+[Research software and historical artifacts]({{ page.repository_url }})
+{% endif %}
+
 **Joint poster:** Nipuni de Silva and Marko Budišić, SIAM Conference on Applications of Dynamical Systems (DS23), Portland, May 2023.
 
 - [Original research poster]({{ '/assets/pdf/poster_SIAM2023.pdf' | relative_url }}).
@@ -121,5 +127,5 @@ The companion investigation contains independently implemented autoencoder compr
 - **Reference simulation foundation:** VortexDynamics.jl, supplied by Marko Budišić.
 
 {% comment %}
-Approved for website publication. Repository preparation is local, with collaborator code/data and third-party material withheld pending redistribution permission. Do not link the empty research remote as a released software package. Separate autoencoder repositories are not evidence of a vortex latent-ROM pipeline. Preserve the approved presentation title and all eight presentation entries.
+Approved for website publication. Repository released at 1506b091 with the cleared dataset and Nipuni-led artifacts; collaborator simulator code and restricted third-party originals remain local. The 35-file remote tree was verified in a fresh clone. Separate autoencoder repositories are not evidence of a vortex latent-ROM pipeline. Preserve the approved presentation title and all eight presentation entries.
 {% endcomment %}
