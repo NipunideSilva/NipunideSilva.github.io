@@ -7,12 +7,9 @@ importance: 7
 category: "Applied Mathematics & Data Science"
 published: true
 math: true
-case_study_status: published_verified_historical_case
 project_status: historical_graduate_coursework
 research_period: "Fall 2020"
-repository_release_status: released
 github: https://github.com/NipunideSilva/COVID19-mortality_rates
-media_clearance_status: cleared_by_nipuni
 ---
 
 ## Research Objective and Data
@@ -95,4 +92,4 @@ Raw posterior draws were not found: the saved RDS files contain compiled Stan mo
 
 ## Research Resources
 
-[GitHub repository](https://github.com/NipunideSilva/COVID19-mortality_rates): authorized shared R/Stan sources, three original figures, attribution and documented statistical limitations, including unsuccessful experiments. Datasets, original HTML/RDS and uncleared instructional materials are excluded. Missing data provenance and posterior draws prevent an independent full reproduction. [R’s Gamma distribution documentation](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/GammaDist.html) distinguishes shape/rate arguments; [Stan’s distribution reference](https://mc-stan.org/docs/functions-reference/unbounded_discrete_distributions.html) documents the likelihood conventions.
+[GitHub repository](https://github.com/NipunideSilva/COVID19-mortality_rates): shared R/Stan sources, three original figures, attribution and documented statistical limitations, including unsuccessful experiments. Datasets, original HTML/RDS and uncleared instructional materials are excluded. Missing data provenance and posterior draws prevent an independent full reproduction. [R’s Gamma distribution documentation](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/GammaDist.html) distinguishes shape/rate arguments; [Stan’s distribution reference](https://mc-stan.org/docs/functions-reference/unbounded_discrete_distributions.html) documents the likelihood conventions.

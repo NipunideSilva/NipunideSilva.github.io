@@ -6,7 +6,6 @@ importance: 5
 img: assets/img/projects/autoencoder-representation-learning/trefoil-reconstruction.png
 category: "Research Software & Scientific Machine Learning"
 published: true
-case_study_status: content_approved
 research_period: "2022–2023"
 project_status: exploratory_research_with_university_presented_results
 latent_workflow_status: not_established_by_reviewed_artifacts
@@ -160,9 +159,5 @@ The companion study contains the direct trajectory models presented at SIAM. The
 - [Non-dynamical autoencoder notebooks](https://github.com/NipunideSilva/Autoencoder_non_dynamical).
 - [Dynamical-data autoencoder notebooks](https://github.com/NipunideSilva/Autoencoder_Dynamical).
   {% else %}
-  Original notebook collections: **Autoencoder_non_dynamical** and **Autoencoder_Dynamical**.
+  The notebook collections **Autoencoder_non_dynamical** and **Autoencoder_Dynamical** are currently private. Their original exploratory compression/reconstruction findings are summarized above.
   {% endif %}
-
-{% comment %}
-Approved for website publication; keep unavailable repository links withheld. Three experiment images are unchanged notebook PNGs and two are unchanged PowerPoint media; the separately labelled SVG is conceptual, not a numerical result. Repository links remain gated because anonymous access returns 404; no license/release clearance inferred. source commits, zero-based cell/output indices and hashes are in the private planning/provenance record. Autoencoder results were university-presented in October 2022; no autoencoder result is attributed to SIAM 2023. No general claim is made that latent results were never obtained later. User-confirmed independent implementation does not establish completion of latent dynamics or a computational link to vortex artifacts. Preserve the original notebooks and separate research records.
-{% endcomment %}

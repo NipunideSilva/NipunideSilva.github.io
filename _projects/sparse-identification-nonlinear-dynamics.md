@@ -7,7 +7,6 @@ importance: 2
 category: "Research Software & Scientific Machine Learning"
 published: true
 math: true
-case_study_status: published_qualified_historical_case
 project_status: historical_exploratory_research
 github: https://github.com/NipunideSilva/SINDy-for-collective-dynamics
 ---
@@ -94,6 +93,6 @@ Other stored examples recover expected oscillator/Lorenz coefficient support, se
 
 ## Resources and Presentation Context
 
-[GitHub repository](https://github.com/NipunideSilva/SINDy-for-collective-dynamics) contains the original implementation and notebooks, the two unchanged cached figures, exact provenance, dependency inventory and detailed historical limitations. No new experiment, dependency installation or silent correction of the historical results was performed for this release.
+[GitHub repository](https://github.com/NipunideSilva/SINDy-for-collective-dynamics) contains the original implementation and notebooks, the two unchanged cached figures, exact provenance, dependency inventory and detailed historical limitations. The numerical sources and figures preserve their historical experimental records.
 
-The existing [RAPS 2024 presentation]({{ '/publications/#desilva2024CURAPS' | relative_url }}), _Dynamics and Learning of Interacting Particle Systems_, credits Nipuni de Silva and Uresha Dias, with advisor James M. Greene. It includes sparse polynomial/opinion examples, but its panels do not establish a byte-exact notebook/run mapping or measured speedup. The [ICERM 2024 poster]({{ '/publications/#desilva2024ICERM' | relative_url }}) lists a SINDy comparison as future work. Both original presentation records and their full credit remain unchanged.
+The existing [RAPS 2024 presentation]({{ '/publications/#desilva2024CURAPS' | relative_url }}), _Dynamics and Learning of Interacting Particle Systems_, credits Nipuni de Silva and Uresha Dias, with advisor James M. Greene. The deck qualitatively contrasts sparse representation and nonparametric learning: slides 5 and 8–10 discuss library sparsity, kernel flexibility and computational/data requirements. These are methodological observations rather than a matched timing, sample-efficiency or accuracy benchmark. The panels do not establish a byte-exact notebook/run mapping, and the slide’s sparse-optimization notation differs from the implemented threshold/refit procedure. The [ICERM 2024 poster]({{ '/publications/#desilva2024ICERM' | relative_url }}) lists a SINDy comparison as future work. Both original presentation records and their full credit remain unchanged.

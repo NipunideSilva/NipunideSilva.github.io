@@ -7,12 +7,9 @@ importance: 6
 category: "Applied Mathematics & Data Science"
 published: true
 math: true
-case_study_status: published_verified_historical_case
 project_status: historical_collaborative_research
 research_period: "Summer 2021"
-repository_release_status: released
 github: https://github.com/NipunideSilva/DMD-with-Gibraltar
-media_clearance_status: cleared_by_nipuni
 ---
 
 ## Research Objective
@@ -120,4 +117,4 @@ $$
 
 ## Research Resources
 
-[GitHub repository](https://github.com/NipunideSilva/DMD-with-Gibraltar): authorized historical MATLAB experiments, four cleared figures, attribution and reproducibility documentation. The original dataset is unavailable in the release because redistribution rights remain unconfirmed. The shared DMD solver and restricted materials are excluded, so the released scripts do not provide an independently executable reproduction. Dated research updates remain preserved locally. The historical method references [Gavish–Donoho singular-value thresholding](https://arxiv.org/abs/1305.5870); this is an established method, not an algorithm I invented.
+[GitHub repository](https://github.com/NipunideSilva/DMD-with-Gibraltar): historical MATLAB experiments, four original figures, attribution and reproducibility documentation. The original dataset is unavailable in the repository because redistribution rights remain unconfirmed. The shared DMD solver and restricted materials are excluded, so the released scripts do not provide an independently executable reproduction. Dated research updates remain preserved locally. The historical method references [Gavish–Donoho singular-value thresholding](https://arxiv.org/abs/1305.5870); this is an established method, not an algorithm I invented.

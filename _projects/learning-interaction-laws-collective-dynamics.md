@@ -6,7 +6,6 @@ importance: 1
 img: assets/img/projects/collective-dynamics/kuramoto-interaction-kernel-recovery.png
 category: "Research Software & Scientific Machine Learning"
 published: true
-case_study_status: approved_for_initial_release
 # Research completion is separate from manuscript publication and portfolio approval.
 project_status: doctoral_research_completed
 manuscript_status: preprint_under_review
@@ -144,5 +143,3 @@ Methods and tools represented in the research software: scientific Python, NumPy
 - [Preprint: Simultaneous inference of environmental and interaction forces in collective dynamics](https://arxiv.org/html/2608.25181v1) — Nipuni de Silva, Ming Zhong, and James M. Greene; arXiv:2608.25181v1, 2026.
 - [Research software repository](https://github.com/NipunideSilva/Collective-Dynamics-Learning-Algorithms).
 - [Notebook guide](https://github.com/NipunideSilva/Collective-Dynamics-Learning-Algorithms/blob/main/notebooks/README.md).
-
-[//]: # "Three figures from subsequent computational experiments are integrated; separate manuscript and repository provenance records are maintained in PORTFOLIO_PLAN.md. Reviewed for the initial professional release."

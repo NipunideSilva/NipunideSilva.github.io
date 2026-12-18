@@ -6,12 +6,10 @@ importance: 11
 img: assets/img/projects/educational-attainment/educational-attainment-static-map.png
 category: "Applied Mathematics & Data Science"
 published: true
-case_study_status: published_sanitized_historical_case
 project_status: completed
 project_type: academic
 project_date: "2020-11"
 modernization_status: in_progress
-release_status: sanitized_website_only
 repository_secured: false
 ---
 

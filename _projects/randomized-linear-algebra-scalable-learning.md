@@ -6,7 +6,6 @@ importance: 5
 img: assets/img/projects/randomized-matrix-sketching/subspace-projection.png
 category: "Applied Mathematics & Data Science"
 published: true
-case_study_status: content_approved
 project_status: completed_workshop_research
 report_status: publicly_available_workshop_report
 ---
