@@ -142,14 +142,14 @@ cv:
           Only direct Neural ODE results were presented at SIAM DS23 (2023); the integrated latent workflow was not
           demonstrated by that deadline.
       - bullet: >-
-          **Dynamic Mode Decomposition and tidal modeling.** **Summer 2021.** Studied tidal patterns and short-horizon
-          forecasting in the Strait of Gibraltar using Dynamic Mode Decomposition (DMD) of simulated sea-surface data
-          in MATLAB.
+          **Dynamic Mode Decomposition of Strait of Gibraltar Surface Currents.** **Summer 2021, under Marko Budišić’s guidance.**
+          Independently conducted MATLAB snapshot/SVD/DMD experiments, spectral analysis, reconstruction, autonomous
+          continuation, evaluation and visualization with collaborator-supplied simulations; shared design and formulation.
     Research Software:
       - bullet: >-
           **ips-learning — lead computational developer.** Python research package accompanying the collective-dynamics
           preprint. [Public repository](https://github.com/NipunideSilva/Collective-Dynamics-Learning-Algorithms)
-    Collaborative Research Programs:
+    Collaborative Research & Academic Projects:
       - bullet: >-
           **SIAM Graduate Student Mathematical Modeling Camp — June 2025.** Participant and report coauthor, Pomona,
           California. Applied SVD in collaborative randomized numerical linear algebra and scalable least-squares
@@ -159,6 +159,9 @@ cv:
           Co-developed the Nick–Nipuni weighting scheme with Nicholas Harbour for domain-aware combination of proxy
           discriminator scores. Worked with Sucharitha Dodamgodage and Nicholas Harbour on the Boot Approach and
           virtual-clinician comparison (§§9.2–9.3); the initial Euclidean weighting was unsuccessful.
+      - bullet: >-
+          **Graduate Bayesian Statistics final project — November 2020.** Co-developed Poisson–Gamma models, R/Stan inference,
+          Markov chain Monte Carlo (MCMC) diagnostics and visualizations with Dinuka de Silva and Thevasha Sathyakumar.
     Talks & Posters:
       - bullet: |-
           **Conference talk**
@@ -229,7 +232,7 @@ cv:
       - bullet: |-
           **Graduate Student Association — Clarkson University**
 
-          - **Treasurer &#124; 2024–2025:** Elected to the executive leadership team after serving as Councilor. Oversaw budgeting, financial planning, fund allocation and financial governance. Served as Lead Member of the Travel Grants Committee and Financial Bylaw Revision Committee, and as a member of the Association Bylaw Revision Committee; contributed to policy development and bylaw revisions.
-          - **Councilor &#124; 2023–2024:** Elected with the third-highest vote count. Represented graduate student interests in governance, policy discussions and decision-making. Served on the Travel Grants Committee and Academic Integrity Committee.
+          - **Treasurer &#124; 2024–2025:** Elected to the executive after Councilor service. Oversaw budgeting, financial planning, fund allocation and financial governance. Lead Member, Travel Grants and Financial Bylaw Revision Committees; Association Bylaw Revision Committee member. Contributed to policy and bylaw development.
+          - **Councilor &#124; 2023–2024:** Elected with the third-highest vote count; represented graduate students in governance, policy and decision-making. Member, Travel Grants and Academic Integrity Committees.
 
           Collaborated with faculty, administrators and student representatives across student-organization roles.
