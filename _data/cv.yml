@@ -31,7 +31,7 @@ cv:
     Education:
       - institution: Clarkson University
         studyType: Ph.D. in Mathematics
-        date: August 4, 2026
+        date: August 2026
         highlights:
           - "Dissertation: “Learning Environmental and Interaction Dynamics in Collective Behavior.”"
           - >-
@@ -114,7 +114,7 @@ cv:
         summary: "Mentor: Henry Boateng. [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ji2NkgcAAAAJ&citation_for_view=Ji2NkgcAAAAJ:u-x6o8ySG0sC)"
     Research Experience:
       - bullet: >-
-          **Doctoral Researcher — Clarkson University.** **Collective dynamics research; Ph.D. completed August 4, 2026. First
+          **Doctoral Researcher — Clarkson University.** **Collective dynamics research; Ph.D. completed August 2026. First
           author and lead computational developer.** Joint inference of interaction laws and environmental or intra-agent
           forces using structured dynamical models, variational learning and mechanism selection.
       - bullet: |-
@@ -237,3 +237,8 @@ cv:
           - **Councilor &#124; 2023–2024:** Elected with the third-highest vote count; represented graduate students in governance, policy and decision-making. Member, Travel Grants and Academic Integrity Committees.
 
           Collaborated with faculty, administrators and student representatives across student-organization roles.
+    "Professional Memberships & Affiliations":
+      - bullet: "Society for Industrial and Applied Mathematics (SIAM)"
+      - bullet: "Association for Women in Mathematics (AWM) — Active member"
+      - bullet: "Girls Who Code — Active member"
+      - bullet: "Pi Mu Epsilon — Mathematics Honor Society"

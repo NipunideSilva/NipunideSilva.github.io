@@ -12,7 +12,7 @@ profile:
 professional_identity: |
   **Adjunct Instructor of Mathematics, Clarkson University**
 
-  Ph.D. in Mathematics, Clarkson University, August, 2026
+  Ph.D. in Mathematics, Clarkson University, August 2026
 
 selected_papers: false # The featured research below links to the published case study.
 social: true # includes social icons at the bottom of the page
