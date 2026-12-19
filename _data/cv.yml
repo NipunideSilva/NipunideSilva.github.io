@@ -137,10 +137,9 @@ cv:
           - Led manuscript preparation alongside substantial collaborative writing contributions.
       - bullet: >-
           **Vortex dynamics and model reduction — Clarkson University.** **2022–2023, under Marko Budišić’s guidance.**
-          Led Python Neural ODE modeling and evaluation using his trajectory dataset. Independently implemented exploratory
-          autoencoders; presented compression/reconstruction at Clarkson (October 2022).
-          Only direct Neural ODE results were presented at SIAM DS23 (2023); the integrated latent workflow was not
-          demonstrated by that deadline.
+          Led development and evaluation of Python Neural ODE models for two-dimensional vortex dynamics using his trajectory dataset; presented
+          results at SIAM DS23 (2023). Independently implemented and investigated autoencoder-based nonlinear dimensionality reduction and
+          reconstruction for reduced-order dynamical modeling; presented exploratory results at Clarkson University (October 2022).
       - bullet: >-
           **Dynamic Mode Decomposition of Strait of Gibraltar Surface Currents.** **Summer 2021, under Marko Budišić’s guidance.**
           Independently conducted MATLAB snapshot/SVD/DMD experiments, spectral analysis, reconstruction, autonomous

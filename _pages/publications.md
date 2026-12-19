@@ -40,9 +40,10 @@ I am the first author and lead computational developer of the collective-dynamic
 
 ## Talks & Posters
 
-### Conference Talk
+### Conference Talks
 
 <div class="publications">
+{% bibliography --group_by none --query @misc[key=greene2026LS26]* %}
 {% bibliography --group_by none --query @misc[key=desilva2025MAA]* %}
 </div>
 
